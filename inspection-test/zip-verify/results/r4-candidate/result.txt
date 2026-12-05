@@ -1,0 +1,6 @@
+PASS: decoded size (115057 bytes)
+PASS: sha256 (e8867372d99c87b3cc3b49acec72fc62b54fb1a83b4ac3b28e26c46cb09d7afb)
+PASS: zip integrity (23 files)
+PASS: file set matches list (listed 23 / actual 23)
+PASS: per-file sha256 (all match)
+RESULT: PASS
