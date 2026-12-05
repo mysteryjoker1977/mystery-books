@@ -1,0 +1,7 @@
+{
+  "name": "r4-candidate",
+  "b64_path": "inspection-test/r4-zip/public-data-v2-candidate-r4-2026-12-05.zip.b64",
+  "expected_size": 115057,
+  "expected_sha256": "e8867372d99c87b3cc3b49acec72fc62b54fb1a83b4ac3b28e26c46cb09d7afb",
+  "files_sha256_path": "inspection-test/r4-zip/FILES-SHA256.txt"
+}
