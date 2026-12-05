@@ -1,0 +1,792 @@
+{
+ "_note": "Phase 0 試作データ（非公開）。記紀本文の記述に基づく試作。IDは試作用の仮ID（他の試作と重複するIDは本登録時に統合・再発行する）。原文抜粋はコーパステキストで照合済み。本登録時に底本（刊本）で再照合して確定する。",
+ "_prototype": true,
+ "claims": [
+  {
+   "absence_record": null,
+   "basis_claim_ids": [],
+   "created_at": "2026-12-03",
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "basis_grade": "A",
+      "changed_by": "kuma",
+      "conclusion_grade": null,
+      "date": "2026-12-03",
+      "reason": "コーパス収録の古事記本文で確認。試作として登録",
+      "timestamp": "2026-12-03T19:50:00+09:00",
+      "trigger": "initial_registration"
+     }
+    ]
+   },
+   "evidence_types": [
+    "literature"
+   ],
+   "id": "CLM-000001",
+   "predecessor": null,
+   "primary_display_entity_id": null,
+   "scope": "対象は古事記上巻の当該段の記述。乱行の具体的内容は本Claimでは扱わない。",
+   "sources": [
+    {
+     "edition": "コーパス収録テキスト",
+     "evidence_type": "literature",
+     "location": "古事記上巻・天の石屋戸の段（コーパス kojiki.txt 220行、乱行から隠れるまで一連の段）",
+     "original_notation": "天照らす大御神",
+     "original_text": "勝さびに天照らす大御神の營田の畔離ち、その溝埋み、またその大嘗聞しめす殿に屎まり散らしき…天の斑馬を逆剥ぎに剥ぎて墮し入るる時に、天の衣織女見驚きて梭に陰上を衝きて死にき。かれここに天照らす大御神見畏みて、天の石屋戸を開きてさし隱りましき",
+     "source_id": "SRC-000001",
+     "source_note": null,
+     "text_quality": "A",
+     "transcription": null,
+     "translation_modern": null
+    }
+   ],
+   "statement": "古事記では、須佐之男命の乱行をきっかけに、天照大御神が天岩屋戸に隠れる",
+   "status": "current",
+   "status_history": [
+    {
+     "changed_by": "kuma",
+     "date": "2026-12-03",
+     "from": null,
+     "reason": "新規登録（試作）",
+     "timestamp": "2026-12-03T19:50:00+09:00",
+     "to": "current"
+    }
+   ],
+   "subject_entity_ids": [
+    "ENT-000001",
+    "ENT-000002",
+    "ENT-000005"
+   ],
+   "successors": [],
+   "type": "description",
+   "updated_at": "2026-12-03"
+  },
+  {
+   "absence_record": null,
+   "basis_claim_ids": [],
+   "created_at": "2026-12-03",
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "basis_grade": "A",
+      "changed_by": "kuma",
+      "conclusion_grade": null,
+      "date": "2026-12-03",
+      "reason": "コーパス収録の古事記本文で確認。試作として登録",
+      "timestamp": "2026-12-03T19:50:00+09:00",
+      "trigger": "initial_registration"
+     }
+    ]
+   },
+   "evidence_types": [
+    "literature"
+   ],
+   "id": "CLM-000002",
+   "predecessor": null,
+   "primary_display_entity_id": null,
+   "scope": "対象は古事記上巻の当該段の記述。",
+   "sources": [
+    {
+     "edition": "コーパス収録テキスト",
+     "evidence_type": "literature",
+     "location": "古事記上巻・天の石屋戸の段（コーパス kojiki.txt 220行）",
+     "original_notation": "天の宇受賣の命",
+     "original_text": "天の宇受賣の命、天の香山の天の日影を手次に繋けて…天の石屋戸に覆槽伏せて蹈みとどろこし、神懸りして…ここに高天の原動みて八百萬の神共に咲ひき",
+     "source_id": "SRC-000001",
+     "source_note": null,
+     "text_quality": "A",
+     "transcription": null,
+     "translation_modern": null
+    }
+   ],
+   "statement": "古事記では、天宇受売命が天岩屋戸の前で踊り、八百万の神々が笑った",
+   "status": "current",
+   "status_history": [
+    {
+     "changed_by": "kuma",
+     "date": "2026-12-03",
+     "from": null,
+     "reason": "新規登録（試作）",
+     "timestamp": "2026-12-03T19:50:00+09:00",
+     "to": "current"
+    }
+   ],
+   "subject_entity_ids": [
+    "ENT-000003",
+    "ENT-000005"
+   ],
+   "successors": [],
+   "type": "description",
+   "updated_at": "2026-12-03"
+  },
+  {
+   "absence_record": null,
+   "basis_claim_ids": [],
+   "created_at": "2026-12-03",
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "basis_grade": "A",
+      "changed_by": "kuma",
+      "conclusion_grade": null,
+      "date": "2026-12-03",
+      "reason": "コーパス収録の古事記本文で確認。試作として登録",
+      "timestamp": "2026-12-03T19:50:00+09:00",
+      "trigger": "initial_registration"
+     }
+    ]
+   },
+   "evidence_types": [
+    "literature"
+   ],
+   "id": "CLM-000003",
+   "predecessor": null,
+   "primary_display_entity_id": null,
+   "scope": "対象は古事記上巻の当該段の記述。",
+   "sources": [
+    {
+     "edition": "コーパス収録テキスト",
+     "evidence_type": "literature",
+     "location": "古事記上巻・天の石屋戸の段（コーパス kojiki.txt 221行）",
+     "original_notation": "天の手力男の神",
+     "original_text": "その隱り立てる手力男の神、その御手を取りて引き出だしまつりき",
+     "source_id": "SRC-000001",
+     "source_note": null,
+     "text_quality": "A",
+     "transcription": null,
+     "translation_modern": null
+    }
+   ],
+   "statement": "古事記では、天手力男神が天照大御神の手を取って岩屋戸から引き出した",
+   "status": "current",
+   "status_history": [
+    {
+     "changed_by": "kuma",
+     "date": "2026-12-03",
+     "from": null,
+     "reason": "新規登録（試作）",
+     "timestamp": "2026-12-03T19:50:00+09:00",
+     "to": "current"
+    }
+   ],
+   "subject_entity_ids": [
+    "ENT-000004",
+    "ENT-000001",
+    "ENT-000005"
+   ],
+   "successors": [],
+   "type": "description",
+   "updated_at": "2026-12-03"
+  },
+  {
+   "absence_record": null,
+   "basis_claim_ids": [],
+   "created_at": "2026-12-03",
+   "evaluation": {
+    "basis_grade": "B",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "basis_grade": "A",
+      "changed_by": "kuma",
+      "conclusion_grade": null,
+      "date": "2026-12-03",
+      "reason": "コーパス収録の日本書紀本文で確認。試作として登録",
+      "timestamp": "2026-12-03T19:50:00+09:00",
+      "trigger": "initial_registration"
+     },
+     {
+      "basis_grade": "B",
+      "changed_by": "kuma",
+      "conclusion_grade": null,
+      "date": "2026-12-03",
+      "reason": "検収対応：根拠に日本書紀（コーパステキスト品質B・OCR由来）を含む構成のため、文書②の考え方に沿って根拠評価をAからBへ1段階見直し（文書③§7の1段階変更）",
+      "timestamp": "2026-12-03T20:10:00+09:00",
+      "trigger": "inspection_fix"
+     }
+    ]
+   },
+   "evidence_types": [
+    "literature"
+   ],
+   "id": "CLM-000004",
+   "predecessor": null,
+   "primary_display_entity_id": null,
+   "scope": "対象は日本書紀の当該巻の本文と一書。異伝の内容の詳細は本Claimでは扱わない。",
+   "sources": [
+    {
+     "edition": "コーパス収録テキスト",
+     "evidence_type": "literature",
+     "location": "日本書紀・神代上（コーパス nihon-shoki.txt 81〜83行）",
+     "original_notation": "天石窟・天石窟戶",
+     "original_text": "（本文）故れ天照大神素戔嗚尊に謂りて曰く、汝猶黑き心ありき、汝と相見じとのたまひて、乃ち天石窟に入りまして磐戶を門着しつ …（一書）一書に曰く、是の後に稚日女尊齋服殿に坐し、神之御服を織りたまふ。素戔嗚尊見そなはして、則ち斑駒を逆剝ぎて、殿の內に投入る（81行）",
+     "source_id": "SRC-000002",
+     "source_note": null,
+     "text_quality": "B",
+     "transcription": null,
+     "translation_modern": null
+    }
+   ],
+   "statement": "日本書紀にも天岩戸の神話が記録されており、一書（異伝）として異なる伝承も併記されている",
+   "status": "current",
+   "status_history": [
+    {
+     "changed_by": "kuma",
+     "date": "2026-12-03",
+     "from": null,
+     "reason": "新規登録（試作）",
+     "timestamp": "2026-12-03T19:50:00+09:00",
+     "to": "current"
+    }
+   ],
+   "subject_entity_ids": [
+    "ENT-000005"
+   ],
+   "successors": [],
+   "type": "description",
+   "updated_at": "2026-12-03"
+  },
+  {
+   "absence_record": null,
+   "basis_claim_ids": [],
+   "created_at": "2026-12-03",
+   "evaluation": {
+    "basis_grade": "B",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "basis_grade": "A",
+      "changed_by": "kuma",
+      "conclusion_grade": null,
+      "date": "2026-12-03",
+      "reason": "両書の本文で表記を確認。試作として登録",
+      "timestamp": "2026-12-03T19:50:00+09:00",
+      "trigger": "initial_registration"
+     },
+     {
+      "basis_grade": "B",
+      "changed_by": "kuma",
+      "conclusion_grade": null,
+      "date": "2026-12-03",
+      "reason": "検収対応：根拠に日本書紀（コーパステキスト品質B・OCR由来）を含む構成のため、文書②の考え方に沿って根拠評価をAからBへ1段階見直し（文書③§7の1段階変更）",
+      "timestamp": "2026-12-03T20:10:00+09:00",
+      "trigger": "inspection_fix"
+     }
+    ]
+   },
+   "evidence_types": [
+    "literature"
+   ],
+   "id": "CLM-000005",
+   "predecessor": null,
+   "primary_display_entity_id": null,
+   "scope": "対象は両書の当該段の表記。表記の差の理由は主張しない。",
+   "sources": [
+    {
+     "edition": "コーパス収録テキスト",
+     "evidence_type": "literature",
+     "location": "古事記上巻・天の石屋戸の段（コーパス kojiki.txt 220行）",
+     "original_notation": "天の石屋戸",
+     "original_text": "天の石屋戸を開きてさし隱りましき",
+     "source_id": "SRC-000001",
+     "source_note": null,
+     "text_quality": "A",
+     "transcription": null,
+     "translation_modern": null
+    },
+    {
+     "edition": "コーパス収録テキスト",
+     "evidence_type": "literature",
+     "location": "日本書紀・神代上（コーパス nihon-shoki.txt 78行）",
+     "original_notation": "天石窟・天石窟戶",
+     "original_text": "乃ち天石窟に入りまして、磐戶を閉して幽居しぬ",
+     "source_id": "SRC-000002",
+     "source_note": null,
+     "text_quality": "B",
+     "transcription": null,
+     "translation_modern": null
+    }
+   ],
+   "statement": "岩戸の名称は、古事記では「天の石屋戸」、日本書紀では「天石窟（戸）」と表記が異なる",
+   "status": "current",
+   "status_history": [
+    {
+     "changed_by": "kuma",
+     "date": "2026-12-03",
+     "from": null,
+     "reason": "新規登録（試作）",
+     "timestamp": "2026-12-03T19:50:00+09:00",
+     "to": "current"
+    }
+   ],
+   "subject_entity_ids": [
+    "ENT-000005"
+   ],
+   "successors": [],
+   "type": "description",
+   "updated_at": "2026-12-03"
+  },
+  {
+   "absence_record": null,
+   "basis_claim_ids": [],
+   "created_at": "2026-12-03",
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "basis_grade": "A",
+      "changed_by": "kuma",
+      "conclusion_grade": null,
+      "date": "2026-12-03",
+      "reason": "コーパス収録の古事記本文で確認。試作として登録",
+      "timestamp": "2026-12-03T19:50:00+09:00",
+      "trigger": "initial_registration"
+     }
+    ]
+   },
+   "evidence_types": [
+    "literature"
+   ],
+   "id": "CLM-000006",
+   "predecessor": null,
+   "primary_display_entity_id": null,
+   "scope": "対象は古事記上巻の当該段の記述。",
+   "sources": [
+    {
+     "edition": "コーパス収録テキスト",
+     "evidence_type": "literature",
+     "location": "古事記上巻（コーパス kojiki.txt 627行）",
+     "original_notation": "天の宇受賣の命",
+     "original_text": "天の宇受賣の命は猿女の君等が祖",
+     "source_id": "SRC-000001",
+     "source_note": null,
+     "text_quality": "A",
+     "transcription": null,
+     "translation_modern": null
+    }
+   ],
+   "statement": "古事記では、天宇受売命は猿女の君（さるめのきみ）の祖とされる",
+   "status": "current",
+   "status_history": [
+    {
+     "changed_by": "kuma",
+     "date": "2026-12-03",
+     "from": null,
+     "reason": "新規登録（試作）",
+     "timestamp": "2026-12-03T19:50:00+09:00",
+     "to": "current"
+    }
+   ],
+   "subject_entity_ids": [
+    "ENT-000003"
+   ],
+   "successors": [],
+   "type": "description",
+   "updated_at": "2026-12-03"
+  },
+  {
+   "absence_record": {
+    "checked_at": "2026-12-03",
+    "checked_by": "kuma",
+    "checked_sources": [
+     {
+      "edition": "コーパス収録テキスト",
+      "evidence_type": "literature",
+      "range": "上巻・天の石屋戸の段（コーパス kojiki.txt 220〜221行を通読）",
+      "source_id": "SRC-000001",
+      "text_quality": "A"
+     }
+    ],
+    "method": "visual",
+    "recheck_history": [],
+    "result": "古事記上巻・天の石屋戸の段（kojiki.txt 220〜221行）を通読し、現実の所在地を示す記述はなかった。段中に現れる場所表現は高天の原・天の安の河原など神話上の場所のみ",
+    "search_terms": [
+     "天岩屋戸",
+     "岩戸"
+    ],
+    "search_terms_note": "検索語は補助確認として使用：現代の通称「天岩屋戸」は古事記本文に0件（本文の表記は「天の石屋戸」）。「岩戸」は5件ヒットするが、いずれも校註の注釈等であり神話本文の所在地記述ではない。不在判定の本体は目視による通読"
+   },
+   "basis_claim_ids": [],
+   "created_at": "2026-12-03",
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "basis_grade": "A",
+      "changed_by": "kuma",
+      "conclusion_grade": null,
+      "date": "2026-12-03",
+      "reason": "コーパスの古事記本文を当該段について確認。試作として登録",
+      "timestamp": "2026-12-03T19:50:00+09:00",
+      "trigger": "initial_registration"
+     }
+    ]
+   },
+   "evidence_types": [
+    "literature"
+   ],
+   "id": "CLM-000007",
+   "predecessor": null,
+   "primary_display_entity_id": null,
+   "scope": "対象は古事記上巻・天の石屋戸の段（コーパス kojiki.txt 220〜221行、2026-12-03に通読して目視確認）。段中に現れる場所は高天の原・天の安の河原などの神話上の場所のみで、現実の所在地を示す記述はない。他資料・他段への一般化はしない。",
+   "sources": [],
+   "statement": "古事記の天岩屋戸の段に、岩戸の実在の所在地を示す記述は現れない",
+   "status": "current",
+   "status_history": [
+    {
+     "changed_by": "kuma",
+     "date": "2026-12-03",
+     "from": null,
+     "reason": "新規登録（試作）",
+     "timestamp": "2026-12-03T19:50:00+09:00",
+     "to": "current"
+    }
+   ],
+   "subject_entity_ids": [
+    "ENT-000005"
+   ],
+   "successors": [],
+   "type": "absence",
+   "updated_at": "2026-12-03"
+  },
+  {
+   "absence_record": null,
+   "basis_claim_ids": [
+    "CLM-000001"
+   ],
+   "created_at": "2026-12-03",
+   "evaluation": {
+    "basis_grade": "C",
+    "conclusion_grade": "possible",
+    "history": [
+     {
+      "basis_grade": "C",
+      "changed_by": "kuma",
+      "conclusion_grade": "possible",
+      "date": "2026-12-03",
+      "reason": "二次資料に基づく解釈として登録。試作",
+      "timestamp": "2026-12-03T19:50:00+09:00",
+      "trigger": "initial_registration"
+     }
+    ]
+   },
+   "evidence_types": [
+    "literature"
+   ],
+   "id": "CLM-000008",
+   "predecessor": null,
+   "primary_display_entity_id": null,
+   "scope": "土台はCLM-000001（太陽の女神が隠れる記述）。根拠は日食説の学術論文（谷川・相馬2010）の範囲に限定する。冬至説など他の天文・季節説は本Claimの対象外とし、別出典が特定できた場合に別Claimとして扱う。一次資料に現象名の明示はない。対立する解釈（儀礼・農耕周期など）も存在する。",
+   "sources": [
+    {
+     "edition": "国立天文台報 第13巻（2010）",
+     "evidence_type": "literature",
+     "location": "p.85（要旨・Abstract）。国立天文台リポジトリ公開PDFで確認（2026-12-03）",
+     "original_notation": null,
+     "original_text": "If we omit annular eclipses, the eclipses in 53 AD and 158 AD remain as candidates of the ‘Amano-Iwato’ eclipse.（要旨より）",
+     "source_id": "SRC-000003",
+     "source_note": "二次資料（天文学の学術論文）のみを根拠とするため根拠評価はC以下（文書②§8）。論文の解釈：天の磐戸の記事は皆既日食の経験の記録。紀元後1〜300年の候補を検討し、247年・248年の日食はほぼ除外、金環食を除くと53年と158年の皆既日食が候補として残る（要旨・結論部）。 本Claimの命題は、論文の解釈（磐戸記事＝皆既日食の経験の記録）と候補の結論（53年・158年）の範囲に限定しており、いずれも要旨（p.85）に明記されているため、根拠箇所は要旨で足りる。本文の計算過程には依拠しない。",
+     "text_quality": "C",
+     "transcription": null,
+     "translation_modern": null
+    }
+   ],
+   "statement": "天岩戸神話は、皆既日食のような太陽が隠れる天文現象を反映した神話である",
+   "status": "current",
+   "status_history": [
+    {
+     "changed_by": "kuma",
+     "date": "2026-12-03",
+     "from": null,
+     "reason": "新規登録（試作）",
+     "timestamp": "2026-12-03T19:50:00+09:00",
+     "to": "current"
+    }
+   ],
+   "subject_entity_ids": [
+    "ENT-000005"
+   ],
+   "successors": [],
+   "type": "interpretation",
+   "updated_at": "2026-12-03"
+  },
+  {
+   "absence_record": null,
+   "basis_claim_ids": [
+    "CLM-000002",
+    "CLM-000006"
+   ],
+   "created_at": "2026-12-03",
+   "evaluation": {
+    "basis_grade": "C",
+    "conclusion_grade": "possible",
+    "history": [
+     {
+      "basis_grade": "B",
+      "changed_by": "kuma",
+      "conclusion_grade": "possible",
+      "date": "2026-12-03",
+      "reason": "記述Claimを土台とする解釈として登録。試作",
+      "timestamp": "2026-12-03T19:50:00+09:00",
+      "trigger": "initial_registration"
+     },
+     {
+      "basis_grade": "C",
+      "changed_by": "kuma",
+      "conclusion_grade": "possible",
+      "date": "2026-12-03",
+      "reason": "検収対応：根拠が古事記本文のみで、後世の受容（神楽の起源譚としての位置づけ）を直接支える二次資料が未特定のため、根拠評価をBからCへ1段階見直し（文書③§7の1段階変更）",
+      "timestamp": "2026-12-03T20:17:00+09:00",
+      "trigger": "inspection_fix"
+     },
+     {
+      "basis_grade": "B",
+      "changed_by": "kuma",
+      "conclusion_grade": "possible",
+      "date": "2026-12-03",
+      "reason": "検収対応：受容の裏づけとなる二次資料（日本大百科全書「神楽」項ほか百科事典）を特定し根拠に追加したため、根拠評価をCからBへ1段階戻し（文書③§7の1段階変更）",
+      "timestamp": "2026-12-03T20:21:00+09:00",
+      "trigger": "inspection_fix"
+     },
+     {
+      "basis_grade": "C",
+      "changed_by": "kuma",
+      "conclusion_grade": "possible",
+      "date": "2026-12-03",
+      "reason": "検収対応：命題のうち後世の受容部分の根拠は二次資料（ニッポニカ、品質C）のみであり、文書②§8によりClaim全体の根拠評価の上限はC。前回のBへの復帰は規則適用の誤りとして訂正する",
+      "timestamp": "2026-12-03T20:28:00+09:00",
+      "trigger": "inspection_fix"
+     }
+    ]
+   },
+   "evidence_types": [
+    "literature",
+    "tradition"
+   ],
+   "id": "CLM-000009",
+   "predecessor": null,
+   "primary_display_entity_id": null,
+   "scope": "土台はCLM-000002（古事記の舞の記述）。位置づけの根拠は百科事典（日本大百科全書「神楽」項ほか）の記述による。舞の様式がそのまま継承されたという意味ではない。",
+   "sources": [
+    {
+     "edition": "コーパス収録テキスト",
+     "evidence_type": "literature",
+     "location": "古事記上巻・天の石屋戸の段（コーパス kojiki.txt 220行）",
+     "original_notation": "天の宇受賣の命",
+     "original_text": "天の宇受賣の命…天の石屋戸に覆槽伏せて蹈みとどろこし、神懸りして",
+     "source_id": "SRC-000001",
+     "source_note": null,
+     "text_quality": "A",
+     "transcription": null,
+     "translation_modern": null
+    },
+    {
+     "edition": "コトバンク収録版（日本大百科全書（ニッポニカ））",
+     "evidence_type": "tradition",
+     "location": "コトバンク「神楽」項 https://kotobank.jp/word/%E7%A5%9E%E6%A5%BD-43842 の起源説話の記述",
+     "original_notation": null,
+     "original_text": "神楽の起源説話として有名なのは、天照大神が天岩戸に隠れたとき、天岩戸の前で天鈿女命が神がかりして舞ったとする伝承（『古事記』『日本書紀』『古語拾遺』）である",
+     "source_id": "SRC-000004",
+     "source_note": "後世の受容（神楽の起源譚としての位置づけ）の根拠。百科事典が天宇受売命の舞を神楽の神話的起源として扱うことを確認（2026-12-03）。",
+     "text_quality": "C",
+     "transcription": null,
+     "translation_modern": null
+    }
+   ],
+   "statement": "天宇受売命の岩戸前の舞は、後の神楽の起源譚として位置づけられる",
+   "status": "current",
+   "status_history": [
+    {
+     "changed_by": "kuma",
+     "date": "2026-12-03",
+     "from": null,
+     "reason": "新規登録（試作）",
+     "timestamp": "2026-12-03T19:50:00+09:00",
+     "to": "current"
+    }
+   ],
+   "subject_entity_ids": [
+    "ENT-000003",
+    "ENT-000005"
+   ],
+   "successors": [],
+   "type": "interpretation",
+   "updated_at": "2026-12-03"
+  }
+ ],
+ "entities": [
+  {
+   "created_at": "2026-12-03",
+   "display_name": "天照大御神",
+   "display_name_basis_claim_ids": [
+    "CLM-000001"
+   ],
+   "display_name_note": null,
+   "id": "ENT-000001",
+   "kind": "deity",
+   "name": "天照大御神",
+   "name_basis_claim_ids": [
+    "CLM-000001"
+   ],
+   "name_note": null,
+   "name_variants": [
+    "アマテラス"
+   ],
+   "status": "current",
+   "summary": "古事記・日本書紀の天岩戸神話に現れる女神。",
+   "summary_basis_claim_ids": [
+    "CLM-000001",
+    "CLM-000004"
+   ],
+   "updated_at": "2026-12-03"
+  },
+  {
+   "created_at": "2026-12-03",
+   "display_name": "須佐之男命",
+   "display_name_basis_claim_ids": [
+    "CLM-000001"
+   ],
+   "display_name_note": null,
+   "id": "ENT-000002",
+   "kind": "deity",
+   "name": "須佐之男命",
+   "name_basis_claim_ids": [
+    "CLM-000001"
+   ],
+   "name_note": null,
+   "name_variants": [
+    "スサノオ"
+   ],
+   "status": "current",
+   "summary": "古事記の天岩戸神話で、天照大御神が隠れるきっかけとなる乱行を行った神。",
+   "summary_basis_claim_ids": [
+    "CLM-000001"
+   ],
+   "updated_at": "2026-12-03"
+  },
+  {
+   "created_at": "2026-12-03",
+   "display_name": "天宇受売命",
+   "display_name_basis_claim_ids": [
+    "CLM-000002"
+   ],
+   "display_name_note": null,
+   "id": "ENT-000003",
+   "kind": "deity",
+   "name": "天宇受売命",
+   "name_basis_claim_ids": [
+    "CLM-000002"
+   ],
+   "name_note": null,
+   "name_variants": [
+    "アメノウズメ"
+   ],
+   "status": "current",
+   "summary": "古事記の天岩戸神話で、岩屋の前で舞った女神。",
+   "summary_basis_claim_ids": [
+    "CLM-000002"
+   ],
+   "updated_at": "2026-12-03"
+  },
+  {
+   "created_at": "2026-12-03",
+   "display_name": "天手力男神",
+   "display_name_basis_claim_ids": [
+    "CLM-000003"
+   ],
+   "display_name_note": null,
+   "id": "ENT-000004",
+   "kind": "deity",
+   "name": "天手力男神",
+   "name_basis_claim_ids": [
+    "CLM-000003"
+   ],
+   "name_note": null,
+   "name_variants": [
+    "タヂカラオ"
+   ],
+   "status": "current",
+   "summary": "古事記の天岩戸神話で、天照大御神を岩屋から引き出した神。",
+   "summary_basis_claim_ids": [
+    "CLM-000003"
+   ],
+   "updated_at": "2026-12-03"
+  },
+  {
+   "created_at": "2026-12-03",
+   "display_name": "天岩戸神話",
+   "display_name_basis_claim_ids": [],
+   "display_name_note": "一般に用いられる呼称のため表示名に採用。",
+   "id": "ENT-000005",
+   "kind": "event",
+   "name": "天岩戸神話",
+   "name_basis_claim_ids": [],
+   "name_note": "岩戸の名称は資料により表記が異なる（古事記は天の石屋戸、日本書紀は天石窟・天石窟戸）。本項では一般的な総称「天岩戸神話」を代表名とする。",
+   "name_variants": [
+    "天岩屋戸",
+    "天石屋戸",
+    "天石窟",
+    "天の石屋戸",
+    "アマノイワト"
+   ],
+   "status": "current",
+   "summary": "天照大御神が岩屋に隠れ、天宇受売命の舞と天手力男神の引き出しによって出てくる神話のエピソード。",
+   "summary_basis_claim_ids": [
+    "CLM-000001",
+    "CLM-000002",
+    "CLM-000003"
+   ],
+   "updated_at": "2026-12-03"
+  }
+ ],
+ "relations": [],
+ "sources": [
+  {
+   "corpus_ref": "~/workspace/user/classical-texts/",
+   "edition_note": "コーパス収録テキスト（底本情報はコーパスのMANIFESTに記録）",
+   "established": "712年成立",
+   "id": "SRC-000001",
+   "kind": "literature",
+   "note": "",
+   "text_quality_default": "A",
+   "title": "古事記"
+  },
+  {
+   "corpus_ref": "~/workspace/user/classical-texts/",
+   "edition_note": "コーパス収録テキスト（底本情報はコーパスのMANIFESTに記録）",
+   "established": "720年成立",
+   "id": "SRC-000002",
+   "kind": "literature",
+   "note": "コーパスのMANIFESTではOCR由来テキストのため品質B（2026-12-03照合で判明し訂正）",
+   "text_quality_default": "B",
+   "title": "日本書紀"
+  },
+  {
+   "corpus_ref": null,
+   "edition_note": "国立天文台報 第13巻， pp.85–99（2010）。国立天文台の公開PDFで確認（2026-12-03）",
+   "established": "2010年",
+   "id": "SRC-000003",
+   "kind": "secondary",
+   "note": "天岩戸神話を皆既日食の体験の記録と解釈し、候補となる日食を検討した天文学の論文。日食説は荻生徂徠『南留別志』に遡るとされる。他方で冬至説など他の解釈もある",
+   "text_quality_default": "C",
+   "title": "谷川清隆・相馬充「『天の磐戸』日食候補について」国立天文台報 第13巻（2010年）"
+  },
+  {
+   "edition": "コトバンク「神楽」項（日本大百科全書（ニッポニカ）出典）https://kotobank.jp/word/%E7%A5%9E%E6%A5%BD-43842（2026-12-03確認）",
+   "evidence_type": "tradition",
+   "id": "SRC-000004",
+   "kind": "secondary",
+   "note": "百科事典の項目。本Claimの根拠として採用したのは本項（ニッポニカ「神楽」）のみ。ブリタニカ国際大百科事典および國學院大學『神道事典』にも同旨の記述があることは傍証として確認したが、根拠としては採用していない（区別して記録する）。二次資料のため、この資料のみを根拠とする場合は根拠評価C以下（文書②§8）。",
+   "text_quality_default": "C",
+   "title": "日本大百科全書（ニッポニカ）「神楽」項"
+  }
+ ]
+}

@@ -1,0 +1,710 @@
+{
+ "theme": "haraedo",
+ "derived_from": "phase0-snapshot-v18-2026-12-05",
+ "entities": [
+  {
+   "id": "haraedo:ENT-000001",
+   "kind": "deity",
+   "name": "瀬織津比咩",
+   "display_name": "瀬織津姫",
+   "name_variants": [
+    "瀬織津姫",
+    "セオリツヒメ"
+   ],
+   "name_basis_claim_ids": [
+    "haraedo:CLM-000007"
+   ],
+   "display_name_basis_claim_ids": [],
+   "display_name_note": "本ページ内の表示上の名称です。",
+   "summary": "大祓詞に現れる祓戸の神の一柱。",
+   "summary_basis_claim_ids": [
+    "haraedo:CLM-000007"
+   ]
+  },
+  {
+   "id": "haraedo:ENT-000002",
+   "kind": "deity",
+   "name": "速開都咩",
+   "display_name": "速開都咩",
+   "name_variants": [],
+   "name_basis_claim_ids": [
+    "haraedo:CLM-000001"
+   ],
+   "name_note": "代表表記は延喜式巻八TEI本文の表記「速開都咩」。読み「ハヤアキツヒメ」は根拠が確認できていないため、別名（name_variants）には含めていない。",
+   "display_name_basis_claim_ids": [
+    "haraedo:CLM-000001"
+   ],
+   "display_name_note": "表示名も延喜式巻八TEI本文で確認できる表記「速開都咩」に従う。",
+   "summary": "大祓詞に現れる祓戸の神の一柱。",
+   "summary_basis_claim_ids": [
+    "haraedo:CLM-000001"
+   ]
+  },
+  {
+   "id": "haraedo:ENT-000003",
+   "kind": "deity",
+   "name": "気吹戸主",
+   "display_name": "気吹戸主",
+   "name_variants": [
+    "伊吹戸主",
+    "イブキドヌシ"
+   ],
+   "name_basis_claim_ids": [
+    "haraedo:CLM-000002"
+   ],
+   "display_name_basis_claim_ids": [
+    "haraedo:CLM-000002"
+   ],
+   "summary": "大祓詞に現れる祓戸の神の一柱。",
+   "summary_basis_claim_ids": [
+    "haraedo:CLM-000002"
+   ]
+  },
+  {
+   "id": "haraedo:ENT-000004",
+   "kind": "deity",
+   "name": "速佐須良比咩",
+   "display_name": "速佐須良比咩",
+   "name_variants": [
+    "ハヤサスラヒメ"
+   ],
+   "name_basis_claim_ids": [
+    "haraedo:CLM-000003"
+   ],
+   "display_name_basis_claim_ids": [
+    "haraedo:CLM-000003"
+   ],
+   "summary": "大祓詞に現れる祓戸の神の一柱。",
+   "summary_basis_claim_ids": [
+    "haraedo:CLM-000003"
+   ]
+  },
+  {
+   "id": "haraedo:ENT-000005",
+   "kind": "concept",
+   "name": "祓戸四神",
+   "display_name": "祓戸四神",
+   "name_variants": [
+    "祓戸大神",
+    "祓戸の神々"
+   ],
+   "name_basis_claim_ids": [],
+   "name_note": "後世の呼称による編集上のグループ名。大祓詞の本文が「祓戸四神」と明示するわけではないため、代表表記の根拠はClaimではなく本ノートに記録する。",
+   "display_name_basis_claim_ids": [],
+   "display_name_note": "本ページ内の表示上の名称です。",
+   "summary": "大祓詞にこの順序で並んで現れる4柱（瀬織津比咩・速開都咩・気吹戸主・速佐須良比咩）の総称（編集上の分類）。4柱が祓の過程の段階を分担するという説明は、解釈Claim CLM-000009に基づく。",
+   "summary_basis_claim_ids": [
+    "haraedo:CLM-000007",
+    "haraedo:CLM-000009"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "haraedo:SRC-000001",
+   "title": "大祓詞（延喜式巻八所収）",
+   "kind": "literature",
+   "established": "延喜式は927年完成",
+   "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+   "text_quality_default": "A",
+   "attribution": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+   "url": "https://khirin-t.rekihaku.ac.jp/engishiki/viewer/8/"
+  },
+  {
+   "id": "haraedo:SRC-000002",
+   "title": "古事記",
+   "kind": "literature",
+   "established": "712年成立",
+   "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+   "text_quality_default": "A"
+  },
+  {
+   "id": "haraedo:SRC-000003",
+   "title": "日本書紀",
+   "kind": "literature",
+   "established": "720年成立",
+   "edition": "『訓読日本書紀』（岩波文庫、黒板勝美編）を底本とする全文テキスト（雲居の文庫がCC0で配布するOCRテキスト）",
+   "text_quality_default": "B",
+   "quality_note": "OCR由来テキストのため品質B。重要な引用は校訂本との照合を前提とする。"
+  }
+ ],
+ "claims": [
+  {
+   "id": "haraedo:CLM-000001",
+   "type": "description",
+   "statement": "大祓詞（延喜式巻八の採用本文）に「速開都咩」の名が現れる",
+   "scope": "対象は大祓詞（延喜式巻八所収の祝詞）の本文。古事記の速秋津比売との同一性は主張しない。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "haraedo:ENT-000002"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査において一次資料を直接照合して登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：別版テキストの表記例を出典として追加した"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：別版の表記についての断定をやめ、特定の転写における表記に限定。出典の再現性が欠けるため、公開根拠としての採用は保留と明示した"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠の注記についても同趣旨に整理（断定をやめ、転写における表記に限定し、公開根拠としての採用は保留と明示）"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：文面から転写の表記の文を削除し、採用本文における出現に限定。根拠からも転写の出典を外し、転写の記録は公開されない研究記録に移した。評価は変更なし"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "haraedo:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "速開都咩",
+     "original_text": "座〈須〉速開都咩〈止〉云神",
+     "source_note": "延喜式巻八TEI本文の表記は「速開都咩」。"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "haraedo:CLM-000002",
+   "type": "description",
+   "statement": "大祓詞に「気吹戸主」の名が現れる",
+   "scope": "対象は大祓詞の本文。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "haraedo:ENT-000003"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査において一次資料を直接照合して登録"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "haraedo:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "気吹戸主",
+     "original_text": "気吹戸坐〈須〉気吹戸主〈止〉云神"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "haraedo:CLM-000003",
+   "type": "description",
+   "statement": "大祓詞に「速佐須良比咩」の名が現れる",
+   "scope": "対象は大祓詞の本文。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "haraedo:ENT-000004"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査において一次資料を直接照合して登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：箇所表記を原文照合に基づき訂正"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "haraedo:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "速佐須良比咩",
+     "original_text": "根国・底之国〈尓〉坐速佐須良比咩〈登〉云神"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "haraedo:CLM-000004",
+   "type": "description",
+   "statement": "大祓詞では、速開都咩は荒塩之塩の八百道の八塩道之塩の八百会に坐し、持ちて呑み込むと記される",
+   "scope": "対象は大祓詞の本文の直接の記述（所在・神名・動作）に限る。表記は本文の「速開都咩」に限る。前段に列挙される罪（天津罪・国津罪）と「呑み込む」動作との対応づけは本文の直接記述ではなく、解釈Claim（CLM-000009）で扱う。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "haraedo:ENT-000002"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査において一次資料を直接照合して登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：本文の語と文脈に合わせて文面を整理（原文にない解釈語を外した）"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠の注記の断定を転写における表記に限定し、出典の再現性欠如と公開根拠採用の保留を明示。引用を直前の連鎖句まで広げ、直接記述と解釈の境界を注記で示した"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：文面を本文の直接記述（所在・神名・動作）に限定し、表記も採用本文の表記に限った。評価は変更なし"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠の注記に残っていた転写の表記と保留説明を除去（採用本文の引用の根拠には不要なため）。転写の記録は公開されない研究記録に移した。評価は変更なし"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "haraedo:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "速開都咩",
+     "original_text": "速開都咩〈止〉云神、持可可呑〈弖牟〉",
+     "source_note": "延喜式巻八TEI本文の表記は「速開都咩」。引用は直前の「如此持出往〈波〉」の連鎖句まで広げた。罪の列挙（天津罪・国津罪）は同祝詞の前段にあり、この引用では「遺罪」として受ける。原文は速開都咩の動作を直接記すもので、「列挙される罪を呑み込む」という目的語の結びつけは、列挙と祓いの流れを読む解釈である。"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "haraedo:CLM-000005",
+   "type": "description",
+   "statement": "大祓詞では、気吹戸主は気吹戸に坐し、根国・底之国へ吹き放つと記される",
+   "scope": "対象は大祓詞の本文の直接の記述（所在・神名・動作）に限る。前段に列挙される罪（天津罪・国津罪）と「吹き放つ」動作との対応づけは本文の直接記述ではなく、解釈Claim（CLM-000009）で扱う。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "haraedo:ENT-000003"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査において一次資料を直接照合して登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：本文の語の整理と、箇所表記を行をまたぐ範囲へ訂正"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：箇所表記を訂正し、引用を直前の連鎖句まで広げた。罪の列挙との関係は注記で明示し、直接記述と解釈の境界を示した"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：文面を本文の直接記述（所在・神名・動作）に限定。評価は変更なし"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "haraedo:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "気吹戸主",
+     "original_text": "気吹戸主〈止〉云神、根国・底之国〈尓〉気吹放〈弖牟〉",
+     "source_note": "引用は直前の「如此〈久〉可可呑〈弖波〉」の連鎖句まで広げた。罪の列挙（天津罪・国津罪）は同祝詞の前段にあり、この引用では「遺罪」として受ける。原文は気吹戸主の動作を直接記すもので、「列挙される罪を吹き放つ」という目的語の結びつけは、列挙と祓いの流れを読む解釈である。"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "haraedo:CLM-000006",
+   "type": "description",
+   "statement": "大祓詞では、速佐須良比咩は根国・底之国に坐し、持ちて失わせると記される",
+   "scope": "対象は大祓詞の本文の直接の記述（所在・神名・動作）に限る。前段に列挙される罪（天津罪・国津罪）と「失わせる」動作との対応づけは本文の直接記述ではなく、解釈Claim（CLM-000009）で扱う。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "haraedo:ENT-000004"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査において一次資料を直接照合して登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：本文の語の整理と、箇所表記を訂正"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：引用を直前の連鎖句まで広げ、罪の列挙との関係を注記で明示し、直接記述と解釈の境界を示した"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：文面を本文の直接記述（所在・神名・動作）に限定。評価は変更なし"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "haraedo:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "速佐須良比咩",
+     "original_text": "速佐須良比咩〈登〉云神、持佐須良比失〈弖牟〉",
+     "source_note": "引用は直前の「如此〈久〉気吹放〈弖波〉」の連鎖句まで広げた。罪の列挙（天津罪・国津罪）は同祝詞の前段にあり、この引用では「遺罪」として受ける。原文は速佐須良比咩の動作を直接記すもので、「列挙される罪を持ち去って失わせる」という目的語の結びつけは、列挙と祓いの流れを読む解釈である。"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "haraedo:CLM-000007",
+   "type": "description",
+   "statement": "大祓詞では、瀬織津比咩・速開都咩・気吹戸主・速佐須良比咩の4柱の名が、この順序で並んで現れる",
+   "scope": "対象は大祓詞の本文の記述。「祓戸四神」という呼称自体は後世のもので、本文の明示ではない（グループ化はRELで編集分類として扱う）。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "haraedo:ENT-000001",
+    "haraedo:ENT-000002",
+    "haraedo:ENT-000003",
+    "haraedo:ENT-000004",
+    "haraedo:ENT-000005"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査において一次資料を直接照合して登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：記述 Claim として神名の列挙に絞り、箇所表記も訂正。役割と連鎖の解釈は解釈 Claim が担う形に整理"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠の注記の断定を転写における表記に限定し、出典の再現性欠如と公開根拠採用の保留を明示した"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠の注記に残っていた転写の表記と保留説明を除去。転写の記録は公開されない研究記録に移した。評価は変更なし"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "haraedo:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "瀬織津比咩・速開都咩・気吹戸主・速佐須良比咩",
+     "original_text": "坐瀬織津比咩〈止〉云神…座〈須〉速開都咩〈止〉云神…気吹戸主〈止〉云神…速佐須良比咩〈登〉云神",
+     "source_note": "延喜式巻八TEI本文の表記は「速開都咩」。 この引用は原文の連続箇所ではなく、4柱の名を示す部分だけを「…」でつないだ再抜粋である。省略した箇所の原文：①「、大海原〈尓〉持出〈奈武〉、如此持出往〈波〉、荒塩之塩〈乃〉八百道〈乃〉八塩道之塩〈乃〉八百会〈尓〉」②「、持可可呑〈弖牟〉、如此〈久〉可可呑〈弖波〉、気吹戸坐〈須〉」③「、根国・底之国〈尓〉気吹放〈弖牟〉、如此〈久〉気吹放〈弖波〉、根国・底之国〈尓〉坐」。各柱の役割の原文は、個別の Claim の引用で別途示される。"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "haraedo:CLM-000008",
+   "type": "absence",
+   "statement": "速開都咩の表記でも、この神の名は古事記・日本書紀の本文に現れない",
+   "scope": "対象は古事記（全3巻）と日本書紀（全30巻）の本文。確認に用いたテキストの品質は、古事記がA（校註本ベース）、日本書紀がB（OCR由来）であり、不在の判定はこの品質区分を前提とする。特に日本書紀側はOCRの認識漏れの可能性を排除できないため、不在の主張は「確認に用いた現行テキストで確認できる範囲」に限る。古事記には「速」で始まる神名で表記の近い「速秋津比売」が現れるが、表記が異なる別の神名として扱い、同一視はしない。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "haraedo:ENT-000002"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "B",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査で確認して登録"
+     },
+     {
+      "date": "2026-12-03",
+      "trigger": "inspection_fix",
+      "basis_grade": "B",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠にOCR由来のテキスト（品質B）を含むため、評価ルールに基づき根拠評価をAからBへ変更"
+     },
+     {
+      "date": "2026-12-03",
+      "trigger": "publication_withdrawn",
+      "basis_grade": "B",
+      "conclusion_grade": null,
+      "summary": "公開判断：根拠の権利確認が済むまで公開を見送り（2026-12-03）。Claim登録と評価は変更なし。権利確認ができれば公開対象に復帰する"
+     }
+    ]
+   },
+   "sources": [],
+   "absence_record": {
+    "method": "全文検索と目視照合",
+    "search_terms": [
+     "速開都咩",
+     "ハヤアキツヒメ"
+    ],
+    "checked_at": "2026-11-30",
+    "checked_sources": [
+     {
+      "source_id": "haraedo:SRC-000002",
+      "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+      "range": "全巻",
+      "evidence_type": "literature",
+      "text_quality": "A"
+     },
+     {
+      "source_id": "haraedo:SRC-000003",
+      "edition": "『訓読日本書紀』（岩波文庫、黒板勝美編）を底本とする全文テキスト（雲居の文庫がCC0で配布するOCRテキスト）",
+      "range": "全30巻",
+      "evidence_type": "literature",
+      "text_quality": "B"
+     }
+    ],
+    "search_terms_note": "いずれも古事記・日本書紀の全文検索で0件（2026-12-03実施。「速開都咩」は検収対応時に追加で検索し0件を確認）。陽性対照：速秋津比賣は古事記2件。なお、検索語「ハヤアキツヒメ」は検索範囲を広げるために用いた語であり、「速開都咩」の読みの確定を意味しない（同名の読み自体は根拠未確認）。"
+   }
+  },
+  {
+   "id": "haraedo:CLM-000009",
+   "type": "interpretation",
+   "statement": "祓戸四神は、祓の過程の段階（持ち出す・呑む・吹き放つ・失わせる）を分担する機能的な連鎖として構成されている",
+   "scope": "土台はCLM-000007（4柱の連鎖の記述）と各柱の動作の記述Claim（CLM-000004〜000006）。各柱の動作が、前段に列挙される罪（天津罪・国津罪、のち「遺罪」として受けられるもの）への対応であるという読みは、本Claimの解釈に含まれる。本文は罪の列挙と各柱の動作を続けて記すが、動作の対象が列挙された罪であることは本文に明示されないため、記述Claim（CLM-000004〜000006）は動作のみを記し、罪との対応づけは本Claimに委ねる。各柱の独立した神格や信仰の主張は含まない。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "haraedo:ENT-000005"
+   ],
+   "basis_claim_ids": [
+    "haraedo:CLM-000004",
+    "haraedo:CLM-000005",
+    "haraedo:CLM-000006",
+    "haraedo:CLM-000007"
+   ],
+   "evaluation": {
+    "basis_grade": "C",
+    "conclusion_grade": "likely",
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": "likely",
+      "summary": "本文の連鎖構造に基づく読みとして登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "C",
+      "conclusion_grade": "likely",
+      "summary": "検収時の見直し：「機能的な連鎖」は順序と各役割を統合した研究上の解釈のため、根拠をAからCへ引き下げた（結論は維持）。段階の語も原文の動詞に合わせた"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "C",
+      "conclusion_grade": "likely",
+      "summary": "検収時の見直し：土台の記述 Claim から罪との対応づけが外れたことに合わせ、その対応づけが本 Claim の解釈であることを範囲に明示し、土台の Claim を追加。文面・評価は変更なし"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "haraedo:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_text": "坐瀬織津比咩〈止〉云神…座〈須〉速開都咩〈止〉云神…気吹戸主〈止〉云神…速佐須良比咩〈登〉云神",
+     "source_note": "この引用は原文の連続箇所ではなく、4柱の名を示す部分だけを「…」でつないだ再抜粋である。省略した箇所の原文：①「、大海原〈尓〉持出〈奈武〉、如此持出往〈波〉、荒塩之塩〈乃〉八百道〈乃〉八塩道之塩〈乃〉八百会〈尓〉」②「、持可可呑〈弖牟〉、如此〈久〉可可呑〈弖波〉、気吹戸坐〈須〉」③「、根国・底之国〈尓〉気吹放〈弖牟〉、如此〈久〉気吹放〈弖波〉、根国・底之国〈尓〉坐」。各柱の役割の原文は、個別の Claim の引用で別途示される。"
+    }
+   ],
+   "absence_record": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "haraedo:REL-000001",
+   "kind": "member_of",
+   "from_entity_id": "haraedo:ENT-000002",
+   "to_entity_id": "haraedo:ENT-000005",
+   "basis_type": "editorial",
+   "basis_claim_ids": [
+    "haraedo:CLM-000001",
+    "haraedo:CLM-000007"
+   ],
+   "note": "祓戸四神（グループ実体）への所属。編集上のグループ化であり、「祓戸四神」という括り自体は後世の呼称。本文の明示的な所属表示ではない。",
+   "editorial_reason": "大祓詞で連鎖して現れる4柱を、読者の理解のために1グループとして整理するため"
+  },
+  {
+   "id": "haraedo:REL-000002",
+   "kind": "member_of",
+   "from_entity_id": "haraedo:ENT-000003",
+   "to_entity_id": "haraedo:ENT-000005",
+   "basis_type": "editorial",
+   "basis_claim_ids": [
+    "haraedo:CLM-000002",
+    "haraedo:CLM-000007"
+   ],
+   "note": "祓戸四神（グループ実体）への所属。編集上のグループ化であり、「祓戸四神」という括り自体は後世の呼称。本文の明示的な所属表示ではない。",
+   "editorial_reason": "大祓詞で連鎖して現れる4柱を、読者の理解のために1グループとして整理するため"
+  },
+  {
+   "id": "haraedo:REL-000003",
+   "kind": "member_of",
+   "from_entity_id": "haraedo:ENT-000004",
+   "to_entity_id": "haraedo:ENT-000005",
+   "basis_type": "editorial",
+   "basis_claim_ids": [
+    "haraedo:CLM-000003",
+    "haraedo:CLM-000007"
+   ],
+   "note": "祓戸四神（グループ実体）への所属。編集上のグループ化であり、「祓戸四神」という括り自体は後世の呼称。本文の明示的な所属表示ではない。",
+   "editorial_reason": "大祓詞で連鎖して現れる4柱を、読者の理解のために1グループとして整理するため"
+  },
+  {
+   "id": "haraedo:REL-000004",
+   "kind": "member_of",
+   "from_entity_id": "haraedo:ENT-000001",
+   "to_entity_id": "haraedo:ENT-000005",
+   "basis_type": "editorial",
+   "basis_claim_ids": [
+    "haraedo:CLM-000007"
+   ],
+   "note": "祓戸四神（グループ実体）への所属。編集上のグループ化であり、「祓戸四神」という括り自体は後世の呼称。本文の明示的な所属表示ではない。",
+   "editorial_reason": "大祓詞で連鎖して現れる4柱を、読者の理解のために1グループとして整理するため"
+  }
+ ]
+}

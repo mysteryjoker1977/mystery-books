@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-05",
+ "note": "ソラのv17再検収・一次結果（2026-12-05）対応：瀬織津姫CLM-000009のstatementの断定（古代に遡るものではなく）を解消し、評価履歴に検収訂正を追記。評価値C／possible維持、公開JSON再生成・デプロイなし",
+ "sha256": {
+  "seoritsuhime-prototype.json": "cd79cea490d7ac889f459aadc92e58739858c57842cb7ea61a9cd5ecb7cb720c",
+  "haraedo-prototype.json": "4eaad76ec7a5508a112ea10dcb76ec7909871105e0950da4a7acfbb64b92426a",
+  "amanoiwato-prototype.json": "44dc25dc76a6748c88d5f64767963e6a9185fa9e1323de56ef59845e6cd0b411"
+ },
+ "snapshot": "v18"
+}
