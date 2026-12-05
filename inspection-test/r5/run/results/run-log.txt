@@ -1,0 +1,681 @@
+=== TEAM JOKER r5 verifier run (GitHub Actions clean environment) ===
+date_utc: 2026-12-05T01:15:03Z
+runner_os: Linux 7.0.0-1020-azure x86_64
+python: Python 3.14.4
+layout: inspection-test/r5/package -> files/pkg ; inspection-test/r5/prototype-v18 -> hidden_files/snapshots/phase0-snapshot-v18-2026-12-05
+--- verifier output (stdout+stderr) ---
+== run header ==
+script: /home/runner/work/mystery-books/mystery-books/files/pkg/verify_public_package_v2.py
+script sha256: cf658236f2eca0f75ab73deb42f5f7a27fc2cfc774b6e830bea0c7a31484e411
+python: 3.14.4 / Linux x86_64
+== A. v18 snapshot integrity vs MANIFEST ==
+[PASS] seoritsuhime: sha256 matches v18 MANIFEST 
+[PASS] haraedo: sha256 matches v18 MANIFEST 
+[PASS] amanoiwato: sha256 matches v18 MANIFEST 
+== B/C/D/E/F. public data checks ==
+[PASS] seoritsuhime: derived_from is v18 
+[PASS] seoritsuhime: top-level structure 
+[PASS] seoritsuhime: claim count (12)
+[PASS] seoritsuhime:CLM-000001 statement unchanged 
+[PASS] seoritsuhime:CLM-000001 basis_grade unchanged 
+[PASS] seoritsuhime:CLM-000001 conclusion_grade unchanged 
+[PASS] seoritsuhime:CLM-000001 history count unchanged (1)
+[PASS] seoritsuhime:CLM-000001 allowed values 
+[PASS] seoritsuhime:CLM-000001 history entry schema 
+[PASS] seoritsuhime:CLM-000001 quotation within limit and reviewed (31 chars, limit 80)
+[PASS] seoritsuhime:CLM-000001 Oharae attribution present 
+[PASS] seoritsuhime:CLM-000002 statement unchanged 
+[PASS] seoritsuhime:CLM-000002 basis_grade unchanged 
+[PASS] seoritsuhime:CLM-000002 conclusion_grade unchanged 
+[PASS] seoritsuhime:CLM-000002 history count unchanged (4)
+[PASS] seoritsuhime:CLM-000002 allowed values 
+[PASS] seoritsuhime:CLM-000002 history entry schema 
+[PASS] seoritsuhime:CLM-000002 history entry schema 
+[PASS] seoritsuhime:CLM-000002 history entry schema 
+[PASS] seoritsuhime:CLM-000002 history entry schema 
+[PASS] seoritsuhime:CLM-000002 quotation within limit and reviewed (24 chars, limit 80)
+[PASS] seoritsuhime:CLM-000002 Oharae attribution present 
+[PASS] seoritsuhime:CLM-000003 statement unchanged 
+[PASS] seoritsuhime:CLM-000003 basis_grade unchanged 
+[PASS] seoritsuhime:CLM-000003 conclusion_grade unchanged 
+[PASS] seoritsuhime:CLM-000003 history count unchanged (2)
+[PASS] seoritsuhime:CLM-000003 allowed values 
+[PASS] seoritsuhime:CLM-000003 history entry schema 
+[PASS] seoritsuhime:CLM-000003 history entry schema 
+[PASS] seoritsuhime:CLM-000003 quotation within limit and reviewed (36 chars, limit 80)
+[PASS] seoritsuhime:CLM-000003 Oharae attribution present 
+[PASS] seoritsuhime:CLM-000004 statement unchanged 
+[PASS] seoritsuhime:CLM-000004 basis_grade unchanged 
+[PASS] seoritsuhime:CLM-000004 conclusion_grade unchanged 
+[PASS] seoritsuhime:CLM-000004 history count unchanged (2)
+[PASS] seoritsuhime:CLM-000004 allowed values 
+[PASS] seoritsuhime:CLM-000004 history entry schema 
+[PASS] seoritsuhime:CLM-000004 history entry schema 
+[PASS] seoritsuhime:CLM-000005 statement unchanged 
+[PASS] seoritsuhime:CLM-000005 basis_grade unchanged 
+[PASS] seoritsuhime:CLM-000005 conclusion_grade unchanged 
+[PASS] seoritsuhime:CLM-000005 history count unchanged (3)
+[PASS] seoritsuhime:CLM-000005 allowed values 
+[PASS] seoritsuhime:CLM-000005 history entry schema 
+[PASS] seoritsuhime:CLM-000005 history entry schema 
+[PASS] seoritsuhime:CLM-000005 history entry schema 
+[PASS] seoritsuhime:CLM-000006 statement unchanged 
+[PASS] seoritsuhime:CLM-000006 basis_grade unchanged 
+[PASS] seoritsuhime:CLM-000006 conclusion_grade unchanged 
+[PASS] seoritsuhime:CLM-000006 history count unchanged (2)
+[PASS] seoritsuhime:CLM-000006 allowed values 
+[PASS] seoritsuhime:CLM-000006 history entry schema 
+[PASS] seoritsuhime:CLM-000006 history entry schema 
+[PASS] seoritsuhime:CLM-000006 quotation within limit and reviewed (32 chars, limit 80)
+[PASS] seoritsuhime:CLM-000006 quotation within limit and reviewed (64 chars, limit 80)
+[PASS] seoritsuhime:CLM-000008 statement unchanged 
+[PASS] seoritsuhime:CLM-000008 basis_grade unchanged 
+[PASS] seoritsuhime:CLM-000008 conclusion_grade unchanged 
+[PASS] seoritsuhime:CLM-000008 history count unchanged (5)
+[PASS] seoritsuhime:CLM-000008 allowed values 
+[PASS] seoritsuhime:CLM-000008 history entry schema 
+[PASS] seoritsuhime:CLM-000008 history entry schema 
+[PASS] seoritsuhime:CLM-000008 history entry schema 
+[PASS] seoritsuhime:CLM-000008 history entry schema 
+[PASS] seoritsuhime:CLM-000008 history entry schema 
+[PASS] seoritsuhime:CLM-000008 quotation within limit and reviewed (22 chars, limit 80)
+[PASS] seoritsuhime:CLM-000008 Oharae attribution present 
+[PASS] seoritsuhime:CLM-000007 statement matches documented exception wording 
+[PASS] seoritsuhime:CLM-000007 basis_grade unchanged 
+[PASS] seoritsuhime:CLM-000007 conclusion_grade unchanged 
+[PASS] seoritsuhime:CLM-000007 history count unchanged (3)
+[PASS] seoritsuhime:CLM-000007 allowed values 
+[PASS] seoritsuhime:CLM-000007 history entry schema 
+[PASS] seoritsuhime:CLM-000007 history entry schema 
+[PASS] seoritsuhime:CLM-000007 history entry schema 
+[PASS] seoritsuhime:CLM-000007 quotation within limit and reviewed (22 chars, limit 80)
+[PASS] seoritsuhime:CLM-000007 Oharae attribution present 
+[PASS] seoritsuhime:CLM-000007 quotation within limit and reviewed (17 chars, limit 80)
+[PASS] seoritsuhime:CLM-000010 statement unchanged 
+[PASS] seoritsuhime:CLM-000010 basis_grade unchanged 
+[PASS] seoritsuhime:CLM-000010 conclusion_grade unchanged 
+[PASS] seoritsuhime:CLM-000010 history count unchanged (2)
+[PASS] seoritsuhime:CLM-000010 allowed values 
+[PASS] seoritsuhime:CLM-000010 history entry schema 
+[PASS] seoritsuhime:CLM-000010 history entry schema 
+[PASS] seoritsuhime:CLM-000010 quotation within limit and reviewed (8 chars, limit 80)
+[PASS] seoritsuhime:CLM-000009 statement unchanged 
+[PASS] seoritsuhime:CLM-000009 basis_grade unchanged 
+[PASS] seoritsuhime:CLM-000009 conclusion_grade unchanged 
+[PASS] seoritsuhime:CLM-000009 history count unchanged (3)
+[PASS] seoritsuhime:CLM-000009 allowed values 
+[PASS] seoritsuhime:CLM-000009 history entry schema 
+[PASS] seoritsuhime:CLM-000009 history entry schema 
+[PASS] seoritsuhime:CLM-000009 history entry schema 
+[PASS] seoritsuhime:CLM-000009 quotation within limit and reviewed (8 chars, limit 80)
+[PASS] seoritsuhime:CLM-000011 statement unchanged 
+[PASS] seoritsuhime:CLM-000011 basis_grade unchanged 
+[PASS] seoritsuhime:CLM-000011 conclusion_grade unchanged 
+[PASS] seoritsuhime:CLM-000011 history count unchanged (4)
+[PASS] seoritsuhime:CLM-000011 allowed values 
+[PASS] seoritsuhime:CLM-000011 history entry schema 
+[PASS] seoritsuhime:CLM-000011 history entry schema 
+[PASS] seoritsuhime:CLM-000011 history entry schema 
+[PASS] seoritsuhime:CLM-000011 history entry schema 
+[PASS] seoritsuhime:CLM-000011 quotation within limit and reviewed (24 chars, limit 80)
+[PASS] seoritsuhime:CLM-000011 Oharae attribution present 
+[PASS] seoritsuhime:CLM-000012 statement unchanged 
+[PASS] seoritsuhime:CLM-000012 basis_grade unchanged 
+[PASS] seoritsuhime:CLM-000012 conclusion_grade unchanged 
+[PASS] seoritsuhime:CLM-000012 history count unchanged (3)
+[PASS] seoritsuhime:CLM-000012 allowed values 
+[PASS] seoritsuhime:CLM-000012 history entry schema 
+[PASS] seoritsuhime:CLM-000012 history entry schema 
+[PASS] seoritsuhime:CLM-000012 history entry schema 
+[PASS] seoritsuhime:CLM-000012 quotation within limit and reviewed (47 chars, limit 80)
+[PASS] seoritsuhime:CLM-000012 Oharae attribution present 
+[PASS] seoritsuhime: IDs unique (25 ids)
+[PASS] seoritsuhime: typed references resolve []
+[PASS] seoritsuhime: no internal strings []
+[PASS] seoritsuhime: no excluded record IDs in public data []
+[PASS] seoritsuhime: Oharae source record attribution 
+[PASS] seoritsuhime: quotation review is exactly 1:1 with public quotations unreviewed=[] extra=[]
+[PASS] haraedo: derived_from is v18 
+[PASS] haraedo: top-level structure 
+[PASS] haraedo: claim count (9)
+[PASS] haraedo:CLM-000001 statement unchanged 
+[PASS] haraedo:CLM-000001 basis_grade unchanged 
+[PASS] haraedo:CLM-000001 conclusion_grade unchanged 
+[PASS] haraedo:CLM-000001 history count unchanged (5)
+[PASS] haraedo:CLM-000001 allowed values 
+[PASS] haraedo:CLM-000001 history entry schema 
+[PASS] haraedo:CLM-000001 history entry schema 
+[PASS] haraedo:CLM-000001 history entry schema 
+[PASS] haraedo:CLM-000001 history entry schema 
+[PASS] haraedo:CLM-000001 history entry schema 
+[PASS] haraedo:CLM-000001 quotation within limit and reviewed (13 chars, limit 80)
+[PASS] haraedo:CLM-000001 Oharae attribution present 
+[PASS] haraedo:CLM-000002 statement unchanged 
+[PASS] haraedo:CLM-000002 basis_grade unchanged 
+[PASS] haraedo:CLM-000002 conclusion_grade unchanged 
+[PASS] haraedo:CLM-000002 history count unchanged (1)
+[PASS] haraedo:CLM-000002 allowed values 
+[PASS] haraedo:CLM-000002 history entry schema 
+[PASS] haraedo:CLM-000002 quotation within limit and reviewed (16 chars, limit 80)
+[PASS] haraedo:CLM-000002 Oharae attribution present 
+[PASS] haraedo:CLM-000003 statement unchanged 
+[PASS] haraedo:CLM-000003 basis_grade unchanged 
+[PASS] haraedo:CLM-000003 conclusion_grade unchanged 
+[PASS] haraedo:CLM-000003 history count unchanged (2)
+[PASS] haraedo:CLM-000003 allowed values 
+[PASS] haraedo:CLM-000003 history entry schema 
+[PASS] haraedo:CLM-000003 history entry schema 
+[PASS] haraedo:CLM-000003 quotation within limit and reviewed (21 chars, limit 80)
+[PASS] haraedo:CLM-000003 Oharae attribution present 
+[PASS] haraedo:CLM-000004 statement unchanged 
+[PASS] haraedo:CLM-000004 basis_grade unchanged 
+[PASS] haraedo:CLM-000004 conclusion_grade unchanged 
+[PASS] haraedo:CLM-000004 history count unchanged (5)
+[PASS] haraedo:CLM-000004 allowed values 
+[PASS] haraedo:CLM-000004 history entry schema 
+[PASS] haraedo:CLM-000004 history entry schema 
+[PASS] haraedo:CLM-000004 history entry schema 
+[PASS] haraedo:CLM-000004 history entry schema 
+[PASS] haraedo:CLM-000004 history entry schema 
+[PASS] haraedo:CLM-000004 quotation within limit and reviewed (18 chars, limit 80)
+[PASS] haraedo:CLM-000004 Oharae attribution present 
+[PASS] haraedo:CLM-000005 statement unchanged 
+[PASS] haraedo:CLM-000005 basis_grade unchanged 
+[PASS] haraedo:CLM-000005 conclusion_grade unchanged 
+[PASS] haraedo:CLM-000005 history count unchanged (4)
+[PASS] haraedo:CLM-000005 allowed values 
+[PASS] haraedo:CLM-000005 history entry schema 
+[PASS] haraedo:CLM-000005 history entry schema 
+[PASS] haraedo:CLM-000005 history entry schema 
+[PASS] haraedo:CLM-000005 history entry schema 
+[PASS] haraedo:CLM-000005 quotation within limit and reviewed (26 chars, limit 80)
+[PASS] haraedo:CLM-000005 Oharae attribution present 
+[PASS] haraedo:CLM-000006 statement unchanged 
+[PASS] haraedo:CLM-000006 basis_grade unchanged 
+[PASS] haraedo:CLM-000006 conclusion_grade unchanged 
+[PASS] haraedo:CLM-000006 history count unchanged (4)
+[PASS] haraedo:CLM-000006 allowed values 
+[PASS] haraedo:CLM-000006 history entry schema 
+[PASS] haraedo:CLM-000006 history entry schema 
+[PASS] haraedo:CLM-000006 history entry schema 
+[PASS] haraedo:CLM-000006 history entry schema 
+[PASS] haraedo:CLM-000006 quotation within limit and reviewed (22 chars, limit 80)
+[PASS] haraedo:CLM-000006 Oharae attribution present 
+[PASS] haraedo:CLM-000007 statement unchanged 
+[PASS] haraedo:CLM-000007 basis_grade unchanged 
+[PASS] haraedo:CLM-000007 conclusion_grade unchanged 
+[PASS] haraedo:CLM-000007 history count unchanged (4)
+[PASS] haraedo:CLM-000007 allowed values 
+[PASS] haraedo:CLM-000007 history entry schema 
+[PASS] haraedo:CLM-000007 history entry schema 
+[PASS] haraedo:CLM-000007 history entry schema 
+[PASS] haraedo:CLM-000007 history entry schema 
+[PASS] haraedo:CLM-000007 quotation within limit and reviewed (47 chars, limit 80)
+[PASS] haraedo:CLM-000007 Oharae attribution present 
+[PASS] haraedo:CLM-000008 statement matches documented exception wording 
+[PASS] haraedo:CLM-000008 basis_grade unchanged 
+[PASS] haraedo:CLM-000008 conclusion_grade unchanged 
+[PASS] haraedo:CLM-000008 history count unchanged (3)
+[PASS] haraedo:CLM-000008 allowed values 
+[PASS] haraedo:CLM-000008 history entry schema 
+[PASS] haraedo:CLM-000008 history entry schema 
+[PASS] haraedo:CLM-000008 history entry schema 
+[PASS] haraedo:CLM-000009 statement unchanged 
+[PASS] haraedo:CLM-000009 basis_grade unchanged 
+[PASS] haraedo:CLM-000009 conclusion_grade unchanged 
+[PASS] haraedo:CLM-000009 history count unchanged (3)
+[PASS] haraedo:CLM-000009 allowed values 
+[PASS] haraedo:CLM-000009 history entry schema 
+[PASS] haraedo:CLM-000009 history entry schema 
+[PASS] haraedo:CLM-000009 history entry schema 
+[PASS] haraedo:CLM-000009 quotation within limit and reviewed (47 chars, limit 80)
+[PASS] haraedo:CLM-000009 Oharae attribution present 
+[PASS] haraedo: IDs unique (21 ids)
+[PASS] haraedo: typed references resolve []
+[PASS] haraedo: no internal strings []
+[PASS] haraedo: no excluded record IDs in public data []
+[PASS] haraedo: Oharae source record attribution 
+[PASS] haraedo: quotation review is exactly 1:1 with public quotations unreviewed=[] extra=[]
+[PASS] amanoiwato: derived_from is v18 
+[PASS] amanoiwato: top-level structure 
+[PASS] amanoiwato: claim count (7)
+[PASS] amanoiwato:CLM-000001 statement unchanged 
+[PASS] amanoiwato:CLM-000001 basis_grade unchanged 
+[PASS] amanoiwato:CLM-000001 conclusion_grade unchanged 
+[PASS] amanoiwato:CLM-000001 history count unchanged (1)
+[PASS] amanoiwato:CLM-000001 allowed values 
+[PASS] amanoiwato:CLM-000001 history entry schema 
+[PASS] amanoiwato:CLM-000001 quotation within limit and reviewed (28 chars, limit 80)
+[PASS] amanoiwato:CLM-000002 statement unchanged 
+[PASS] amanoiwato:CLM-000002 basis_grade unchanged 
+[PASS] amanoiwato:CLM-000002 conclusion_grade unchanged 
+[PASS] amanoiwato:CLM-000002 history count unchanged (1)
+[PASS] amanoiwato:CLM-000002 allowed values 
+[PASS] amanoiwato:CLM-000002 history entry schema 
+[PASS] amanoiwato:CLM-000002 quotation within limit and reviewed (70 chars, limit 80)
+[PASS] amanoiwato:CLM-000003 statement unchanged 
+[PASS] amanoiwato:CLM-000003 basis_grade unchanged 
+[PASS] amanoiwato:CLM-000003 conclusion_grade unchanged 
+[PASS] amanoiwato:CLM-000003 history count unchanged (1)
+[PASS] amanoiwato:CLM-000003 allowed values 
+[PASS] amanoiwato:CLM-000003 history entry schema 
+[PASS] amanoiwato:CLM-000003 quotation within limit and reviewed (30 chars, limit 80)
+[PASS] amanoiwato:CLM-000004 statement unchanged 
+[PASS] amanoiwato:CLM-000004 basis_grade unchanged 
+[PASS] amanoiwato:CLM-000004 conclusion_grade unchanged 
+[PASS] amanoiwato:CLM-000004 history count unchanged (2)
+[PASS] amanoiwato:CLM-000004 allowed values 
+[PASS] amanoiwato:CLM-000004 history entry schema 
+[PASS] amanoiwato:CLM-000004 history entry schema 
+[PASS] amanoiwato:CLM-000004 quotation within limit and reviewed (18 chars, limit 80)
+[PASS] amanoiwato:CLM-000005 statement unchanged 
+[PASS] amanoiwato:CLM-000005 basis_grade unchanged 
+[PASS] amanoiwato:CLM-000005 conclusion_grade unchanged 
+[PASS] amanoiwato:CLM-000005 history count unchanged (2)
+[PASS] amanoiwato:CLM-000005 allowed values 
+[PASS] amanoiwato:CLM-000005 history entry schema 
+[PASS] amanoiwato:CLM-000005 history entry schema 
+[PASS] amanoiwato:CLM-000005 quotation within limit and reviewed (16 chars, limit 80)
+[PASS] amanoiwato:CLM-000005 quotation within limit and reviewed (22 chars, limit 80)
+[PASS] amanoiwato:CLM-000006 statement unchanged 
+[PASS] amanoiwato:CLM-000006 basis_grade unchanged 
+[PASS] amanoiwato:CLM-000006 conclusion_grade unchanged 
+[PASS] amanoiwato:CLM-000006 history count unchanged (1)
+[PASS] amanoiwato:CLM-000006 allowed values 
+[PASS] amanoiwato:CLM-000006 history entry schema 
+[PASS] amanoiwato:CLM-000006 quotation within limit and reviewed (15 chars, limit 80)
+[PASS] amanoiwato:CLM-000007 statement unchanged 
+[PASS] amanoiwato:CLM-000007 basis_grade unchanged 
+[PASS] amanoiwato:CLM-000007 conclusion_grade unchanged 
+[PASS] amanoiwato:CLM-000007 history count unchanged (1)
+[PASS] amanoiwato:CLM-000007 allowed values 
+[PASS] amanoiwato:CLM-000007 history entry schema 
+[PASS] amanoiwato: IDs unique (14 ids)
+[PASS] amanoiwato: typed references resolve []
+[PASS] amanoiwato: no internal strings []
+[PASS] amanoiwato: no excluded record IDs in public data []
+[PASS] amanoiwato: quotation review is exactly 1:1 with public quotations unreviewed=[] extra=[]
+[PASS] published count is 28 (28)
+[PASS] excluded set is exactly amanoiwato CLM-000008/000009 {('amanoiwato', 'CLM-000008'), ('amanoiwato', 'CLM-000009')}
+== F. Wikisource source excluded from seoritsuhime public data ==
+[PASS] seoritsuhime:SRC-000005 appears nowhere 
+[PASS] seoritsuhime:CLM-000007 keeps 2 primary sources + 2 r5 secondary sources ['seoritsuhime:SRC-000003', 'seoritsuhime:SRC-000001', 'seoritsuhime:SRC-000006', 'seoritsuhime:SRC-000007']
+== G. rights ledger correspondence ==
+[PASS] ledger source_ref set == all v18 source IDs (13) ledger-only=set() missing=set()
+[PASS] ledger Oharae collated_text is cc_by_4.0 
+== H. r1 transcription-string purge and source URLs ==
+[PASS] seoritsuhime: no transcription-derived string 'Wikisource' 
+[PASS] seoritsuhime: no transcription-derived string '未再現転写' 
+[PASS] seoritsuhime: '速開都比咩' confined to SRC-000006 notes (r5) (occurrences 2)
+[PASS] seoritsuhime:SRC-000001: source url intentionally absent 
+[PASS] seoritsuhime:SRC-000002: source url intentionally absent 
+[PASS] seoritsuhime:SRC-000003: source url present 
+[PASS] seoritsuhime:SRC-000004: source url present 
+[PASS] seoritsuhime:SRC-000006: source url present 
+[PASS] seoritsuhime:SRC-000007: source url present 
+[PASS] haraedo: no transcription-derived string 'Wikisource' 
+[PASS] haraedo: no transcription-derived string '未再現転写' 
+[PASS] haraedo: no transcription-derived string '速開都比咩' 
+[PASS] haraedo:SRC-000001: source url present 
+[PASS] haraedo:SRC-000002: source url intentionally absent 
+[PASS] haraedo:SRC-000003: source url intentionally absent 
+[PASS] amanoiwato: no transcription-derived string 'Wikisource' 
+[PASS] amanoiwato: no transcription-derived string '未再現転写' 
+[PASS] amanoiwato: no transcription-derived string '速開都比咩' 
+[PASS] amanoiwato:SRC-000001: source url intentionally absent 
+[PASS] amanoiwato:SRC-000002: source url intentionally absent 
+== I. history full comparison + history-mapping.csv (r2) ==
+[PASS] seoritsuhime:CLM-000001 history[0] full tuple match 
+[PASS] seoritsuhime:CLM-000001 history-mapping rows == history entries (1 vs 1)
+[PASS] seoritsuhime:CLM-000001 history-mapping[0] matches v18 and public 
+[PASS] seoritsuhime:CLM-000002 history[0] full tuple match 
+[PASS] seoritsuhime:CLM-000002 history[1] full tuple match 
+[PASS] seoritsuhime:CLM-000002 history[2] full tuple match 
+[PASS] seoritsuhime:CLM-000002 history[3] full tuple match 
+[PASS] seoritsuhime:CLM-000002 history-mapping rows == history entries (4 vs 4)
+[PASS] seoritsuhime:CLM-000002 history-mapping[0] matches v18 and public 
+[PASS] seoritsuhime:CLM-000002 history-mapping[1] matches v18 and public 
+[PASS] seoritsuhime:CLM-000002 history-mapping[2] matches v18 and public 
+[PASS] seoritsuhime:CLM-000002 history-mapping[3] matches v18 and public 
+[PASS] seoritsuhime:CLM-000003 history[0] full tuple match 
+[PASS] seoritsuhime:CLM-000003 history[1] full tuple match 
+[PASS] seoritsuhime:CLM-000003 history-mapping rows == history entries (2 vs 2)
+[PASS] seoritsuhime:CLM-000003 history-mapping[0] matches v18 and public 
+[PASS] seoritsuhime:CLM-000003 history-mapping[1] matches v18 and public 
+[PASS] seoritsuhime:CLM-000004 history[0] full tuple match 
+[PASS] seoritsuhime:CLM-000004 history[1] full tuple match 
+[PASS] seoritsuhime:CLM-000004 history-mapping rows == history entries (2 vs 2)
+[PASS] seoritsuhime:CLM-000004 history-mapping[0] matches v18 and public 
+[PASS] seoritsuhime:CLM-000004 history-mapping[1] matches v18 and public 
+[PASS] seoritsuhime:CLM-000005 history[0] full tuple match 
+[PASS] seoritsuhime:CLM-000005 history[1] full tuple match 
+[PASS] seoritsuhime:CLM-000005 history[2] full tuple match 
+[PASS] seoritsuhime:CLM-000005 history-mapping rows == history entries (3 vs 3)
+[PASS] seoritsuhime:CLM-000005 history-mapping[0] matches v18 and public 
+[PASS] seoritsuhime:CLM-000005 history-mapping[1] matches v18 and public 
+[PASS] seoritsuhime:CLM-000005 history-mapping[2] matches v18 and public 
+[PASS] seoritsuhime:CLM-000006 history[0] full tuple match 
+[PASS] seoritsuhime:CLM-000006 history[1] full tuple match 
+[PASS] seoritsuhime:CLM-000006 history-mapping rows == history entries (2 vs 2)
+[PASS] seoritsuhime:CLM-000006 history-mapping[0] matches v18 and public 
+[PASS] seoritsuhime:CLM-000006 history-mapping[1] matches v18 and public 
+[PASS] seoritsuhime:CLM-000008 history[0] full tuple match 
+[PASS] seoritsuhime:CLM-000008 history[1] full tuple match 
+[PASS] seoritsuhime:CLM-000008 history[2] full tuple match 
+[PASS] seoritsuhime:CLM-000008 history[3] full tuple match 
+[PASS] seoritsuhime:CLM-000008 history[4] full tuple match 
+[PASS] seoritsuhime:CLM-000008 history-mapping rows == history entries (5 vs 5)
+[PASS] seoritsuhime:CLM-000008 history-mapping[0] matches v18 and public 
+[PASS] seoritsuhime:CLM-000008 history-mapping[1] matches v18 and public 
+[PASS] seoritsuhime:CLM-000008 history-mapping[2] matches v18 and public 
+[PASS] seoritsuhime:CLM-000008 history-mapping[3] matches v18 and public 
+[PASS] seoritsuhime:CLM-000008 history-mapping[4] matches v18 and public 
+[PASS] seoritsuhime:CLM-000007 history[0] full tuple match 
+[PASS] seoritsuhime:CLM-000007 history[1] full tuple match 
+[PASS] seoritsuhime:CLM-000007 history[2] full tuple match 
+[PASS] seoritsuhime:CLM-000007 history-mapping rows == history entries (3 vs 3)
+[PASS] seoritsuhime:CLM-000007 history-mapping[0] matches v18 and public 
+[PASS] seoritsuhime:CLM-000007 history-mapping[1] matches v18 and public 
+[PASS] seoritsuhime:CLM-000007 history-mapping[2] matches v18 and public 
+[PASS] seoritsuhime:CLM-000010 history[0] full tuple match 
+[PASS] seoritsuhime:CLM-000010 history[1] full tuple match 
+[PASS] seoritsuhime:CLM-000010 history-mapping rows == history entries (2 vs 2)
+[PASS] seoritsuhime:CLM-000010 history-mapping[0] matches v18 and public 
+[PASS] seoritsuhime:CLM-000010 history-mapping[1] matches v18 and public 
+[PASS] seoritsuhime:CLM-000009 history[0] full tuple match 
+[PASS] seoritsuhime:CLM-000009 history[1] full tuple match 
+[PASS] seoritsuhime:CLM-000009 history[2] full tuple match 
+[PASS] seoritsuhime:CLM-000009 history-mapping rows == history entries (3 vs 3)
+[PASS] seoritsuhime:CLM-000009 history-mapping[0] matches v18 and public 
+[PASS] seoritsuhime:CLM-000009 history-mapping[1] matches v18 and public 
+[PASS] seoritsuhime:CLM-000009 history-mapping[2] matches v18 and public 
+[PASS] seoritsuhime:CLM-000011 history[0] full tuple match 
+[PASS] seoritsuhime:CLM-000011 history[1] full tuple match 
+[PASS] seoritsuhime:CLM-000011 history[2] full tuple match 
+[PASS] seoritsuhime:CLM-000011 history[3] full tuple match 
+[PASS] seoritsuhime:CLM-000011 history-mapping rows == history entries (4 vs 4)
+[PASS] seoritsuhime:CLM-000011 history-mapping[0] matches v18 and public 
+[PASS] seoritsuhime:CLM-000011 history-mapping[1] matches v18 and public 
+[PASS] seoritsuhime:CLM-000011 history-mapping[2] matches v18 and public 
+[PASS] seoritsuhime:CLM-000011 history-mapping[3] matches v18 and public 
+[PASS] seoritsuhime:CLM-000012 history[0] full tuple match 
+[PASS] seoritsuhime:CLM-000012 history[1] full tuple match 
+[PASS] seoritsuhime:CLM-000012 history[2] full tuple match 
+[PASS] seoritsuhime:CLM-000012 history-mapping rows == history entries (3 vs 3)
+[PASS] seoritsuhime:CLM-000012 history-mapping[0] matches v18 and public 
+[PASS] seoritsuhime:CLM-000012 history-mapping[1] matches v18 and public 
+[PASS] seoritsuhime:CLM-000012 history-mapping[2] matches v18 and public 
+[PASS] haraedo:CLM-000001 history[0] full tuple match 
+[PASS] haraedo:CLM-000001 history[1] full tuple match 
+[PASS] haraedo:CLM-000001 history[2] full tuple match 
+[PASS] haraedo:CLM-000001 history[3] full tuple match 
+[PASS] haraedo:CLM-000001 history[4] full tuple match 
+[PASS] haraedo:CLM-000001 history-mapping rows == history entries (5 vs 5)
+[PASS] haraedo:CLM-000001 history-mapping[0] matches v18 and public 
+[PASS] haraedo:CLM-000001 history-mapping[1] matches v18 and public 
+[PASS] haraedo:CLM-000001 history-mapping[2] matches v18 and public 
+[PASS] haraedo:CLM-000001 history-mapping[3] matches v18 and public 
+[PASS] haraedo:CLM-000001 history-mapping[4] matches v18 and public 
+[PASS] haraedo:CLM-000002 history[0] full tuple match 
+[PASS] haraedo:CLM-000002 history-mapping rows == history entries (1 vs 1)
+[PASS] haraedo:CLM-000002 history-mapping[0] matches v18 and public 
+[PASS] haraedo:CLM-000003 history[0] full tuple match 
+[PASS] haraedo:CLM-000003 history[1] full tuple match 
+[PASS] haraedo:CLM-000003 history-mapping rows == history entries (2 vs 2)
+[PASS] haraedo:CLM-000003 history-mapping[0] matches v18 and public 
+[PASS] haraedo:CLM-000003 history-mapping[1] matches v18 and public 
+[PASS] haraedo:CLM-000004 history[0] full tuple match 
+[PASS] haraedo:CLM-000004 history[1] full tuple match 
+[PASS] haraedo:CLM-000004 history[2] full tuple match 
+[PASS] haraedo:CLM-000004 history[3] full tuple match 
+[PASS] haraedo:CLM-000004 history[4] full tuple match 
+[PASS] haraedo:CLM-000004 history-mapping rows == history entries (5 vs 5)
+[PASS] haraedo:CLM-000004 history-mapping[0] matches v18 and public 
+[PASS] haraedo:CLM-000004 history-mapping[1] matches v18 and public 
+[PASS] haraedo:CLM-000004 history-mapping[2] matches v18 and public 
+[PASS] haraedo:CLM-000004 history-mapping[3] matches v18 and public 
+[PASS] haraedo:CLM-000004 history-mapping[4] matches v18 and public 
+[PASS] haraedo:CLM-000005 history[0] full tuple match 
+[PASS] haraedo:CLM-000005 history[1] full tuple match 
+[PASS] haraedo:CLM-000005 history[2] full tuple match 
+[PASS] haraedo:CLM-000005 history[3] full tuple match 
+[PASS] haraedo:CLM-000005 history-mapping rows == history entries (4 vs 4)
+[PASS] haraedo:CLM-000005 history-mapping[0] matches v18 and public 
+[PASS] haraedo:CLM-000005 history-mapping[1] matches v18 and public 
+[PASS] haraedo:CLM-000005 history-mapping[2] matches v18 and public 
+[PASS] haraedo:CLM-000005 history-mapping[3] matches v18 and public 
+[PASS] haraedo:CLM-000006 history[0] full tuple match 
+[PASS] haraedo:CLM-000006 history[1] full tuple match 
+[PASS] haraedo:CLM-000006 history[2] full tuple match 
+[PASS] haraedo:CLM-000006 history[3] full tuple match 
+[PASS] haraedo:CLM-000006 history-mapping rows == history entries (4 vs 4)
+[PASS] haraedo:CLM-000006 history-mapping[0] matches v18 and public 
+[PASS] haraedo:CLM-000006 history-mapping[1] matches v18 and public 
+[PASS] haraedo:CLM-000006 history-mapping[2] matches v18 and public 
+[PASS] haraedo:CLM-000006 history-mapping[3] matches v18 and public 
+[PASS] haraedo:CLM-000007 history[0] full tuple match 
+[PASS] haraedo:CLM-000007 history[1] full tuple match 
+[PASS] haraedo:CLM-000007 history[2] full tuple match 
+[PASS] haraedo:CLM-000007 history[3] full tuple match 
+[PASS] haraedo:CLM-000007 history-mapping rows == history entries (4 vs 4)
+[PASS] haraedo:CLM-000007 history-mapping[0] matches v18 and public 
+[PASS] haraedo:CLM-000007 history-mapping[1] matches v18 and public 
+[PASS] haraedo:CLM-000007 history-mapping[2] matches v18 and public 
+[PASS] haraedo:CLM-000007 history-mapping[3] matches v18 and public 
+[PASS] haraedo:CLM-000008 history[0] full tuple match 
+[PASS] haraedo:CLM-000008 history[1] full tuple match 
+[PASS] haraedo:CLM-000008 history[2] full tuple match 
+[PASS] haraedo:CLM-000008 history-mapping rows == history entries (3 vs 3)
+[PASS] haraedo:CLM-000008 history-mapping[0] matches v18 and public 
+[PASS] haraedo:CLM-000008 history-mapping[1] matches v18 and public 
+[PASS] haraedo:CLM-000008 history-mapping[2] matches v18 and public 
+[PASS] haraedo:CLM-000009 history[0] full tuple match 
+[PASS] haraedo:CLM-000009 history[1] full tuple match 
+[PASS] haraedo:CLM-000009 history[2] full tuple match 
+[PASS] haraedo:CLM-000009 history-mapping rows == history entries (3 vs 3)
+[PASS] haraedo:CLM-000009 history-mapping[0] matches v18 and public 
+[PASS] haraedo:CLM-000009 history-mapping[1] matches v18 and public 
+[PASS] haraedo:CLM-000009 history-mapping[2] matches v18 and public 
+[PASS] amanoiwato:CLM-000001 history[0] full tuple match 
+[PASS] amanoiwato:CLM-000001 history-mapping rows == history entries (1 vs 1)
+[PASS] amanoiwato:CLM-000001 history-mapping[0] matches v18 and public 
+[PASS] amanoiwato:CLM-000002 history[0] full tuple match 
+[PASS] amanoiwato:CLM-000002 history-mapping rows == history entries (1 vs 1)
+[PASS] amanoiwato:CLM-000002 history-mapping[0] matches v18 and public 
+[PASS] amanoiwato:CLM-000003 history[0] full tuple match 
+[PASS] amanoiwato:CLM-000003 history-mapping rows == history entries (1 vs 1)
+[PASS] amanoiwato:CLM-000003 history-mapping[0] matches v18 and public 
+[PASS] amanoiwato:CLM-000004 history[0] full tuple match 
+[PASS] amanoiwato:CLM-000004 history[1] full tuple match 
+[PASS] amanoiwato:CLM-000004 history-mapping rows == history entries (2 vs 2)
+[PASS] amanoiwato:CLM-000004 history-mapping[0] matches v18 and public 
+[PASS] amanoiwato:CLM-000004 history-mapping[1] matches v18 and public 
+[PASS] amanoiwato:CLM-000005 history[0] full tuple match 
+[PASS] amanoiwato:CLM-000005 history[1] full tuple match 
+[PASS] amanoiwato:CLM-000005 history-mapping rows == history entries (2 vs 2)
+[PASS] amanoiwato:CLM-000005 history-mapping[0] matches v18 and public 
+[PASS] amanoiwato:CLM-000005 history-mapping[1] matches v18 and public 
+[PASS] amanoiwato:CLM-000006 history[0] full tuple match 
+[PASS] amanoiwato:CLM-000006 history-mapping rows == history entries (1 vs 1)
+[PASS] amanoiwato:CLM-000006 history-mapping[0] matches v18 and public 
+[PASS] amanoiwato:CLM-000007 history[0] full tuple match 
+[PASS] amanoiwato:CLM-000007 history-mapping rows == history entries (1 vs 1)
+[PASS] amanoiwato:CLM-000007 history-mapping[0] matches v18 and public 
+[PASS] history-mapping total rows is 74 (74)
+== J. entity/source/claim-record allowlist diff vs v18 (r2) ==
+[PASS] seoritsuhime: entity set matches v18 subjects 
+[PASS] seoritsuhime:ENT-000001 entity within allowlist []
+[PASS] seoritsuhime:ENT-000002 entity within allowlist []
+[PASS] seoritsuhime:ENT-000003 entity within allowlist []
+[PASS] seoritsuhime:ENT-000004 entity within allowlist []
+[PASS] seoritsuhime:ENT-000005 entity within allowlist []
+[PASS] seoritsuhime:ENT-000006 entity within allowlist []
+[PASS] seoritsuhime: dropped source records == allowlist {'SRC-000005'}
+[PASS] seoritsuhime: added source records == r5 allowlist {'SRC-000007', 'SRC-000006'}
+[PASS] seoritsuhime:SRC-000001 source within allowlist []
+[PASS] seoritsuhime:SRC-000002 source within allowlist []
+[PASS] seoritsuhime:SRC-000003 source within allowlist []
+[PASS] seoritsuhime:SRC-000004 source within allowlist []
+[PASS] seoritsuhime:SRC-000006 added source record matches registered content 
+[PASS] seoritsuhime:SRC-000007 added source record matches registered content 
+[PASS] seoritsuhime:CLM-000001 claim record within allowlist []
+[PASS] seoritsuhime:CLM-000001 source entries within allowlist []
+[PASS] seoritsuhime:CLM-000002 claim record within allowlist []
+[PASS] seoritsuhime:CLM-000002 source entries within allowlist []
+[PASS] seoritsuhime:CLM-000003 claim record within allowlist []
+[PASS] seoritsuhime:CLM-000003 source entries within allowlist []
+[PASS] seoritsuhime:CLM-000004 claim record within allowlist []
+[PASS] seoritsuhime:CLM-000004 source entries within allowlist []
+[PASS] seoritsuhime:CLM-000004 absence record within allowlist 
+[PASS] seoritsuhime:CLM-000005 claim record within allowlist []
+[PASS] seoritsuhime:CLM-000005 source entries within allowlist []
+[PASS] seoritsuhime:CLM-000005 absence record within allowlist 
+[PASS] seoritsuhime:CLM-000006 claim record within allowlist []
+[PASS] seoritsuhime:CLM-000006 source entries within allowlist []
+[PASS] seoritsuhime:CLM-000008 claim record within allowlist []
+[PASS] seoritsuhime:CLM-000008 source entries within allowlist []
+[PASS] seoritsuhime:CLM-000007 claim record within allowlist []
+[PASS] seoritsuhime:CLM-000007 source entries within allowlist []
+[PASS] seoritsuhime:CLM-000010 claim record within allowlist []
+[PASS] seoritsuhime:CLM-000010 source entries within allowlist []
+[PASS] seoritsuhime:CLM-000009 claim record within allowlist []
+[PASS] seoritsuhime:CLM-000009 source entries within allowlist []
+[PASS] seoritsuhime:CLM-000011 claim record within allowlist []
+[PASS] seoritsuhime:CLM-000011 source entries within allowlist []
+[PASS] seoritsuhime:CLM-000012 claim record within allowlist []
+[PASS] seoritsuhime:CLM-000012 source entries within allowlist []
+[PASS] seoritsuhime: relation set matches set()
+[PASS] seoritsuhime:REL-000001 relation within allowlist []
+[PASS] haraedo: entity set matches v18 subjects 
+[PASS] haraedo:ENT-000001 entity within allowlist []
+[PASS] haraedo:ENT-000002 entity within allowlist []
+[PASS] haraedo:ENT-000003 entity within allowlist []
+[PASS] haraedo:ENT-000004 entity within allowlist []
+[PASS] haraedo:ENT-000005 entity within allowlist []
+[PASS] haraedo: dropped source records == allowlist {'SRC-000004'}
+[PASS] haraedo: added source records == r5 allowlist set()
+[PASS] haraedo:SRC-000001 source within allowlist []
+[PASS] haraedo:SRC-000002 source within allowlist []
+[PASS] haraedo:SRC-000003 source within allowlist []
+[PASS] haraedo:CLM-000001 claim record within allowlist []
+[PASS] haraedo:CLM-000001 source entries within allowlist []
+[PASS] haraedo:CLM-000002 claim record within allowlist []
+[PASS] haraedo:CLM-000002 source entries within allowlist []
+[PASS] haraedo:CLM-000003 claim record within allowlist []
+[PASS] haraedo:CLM-000003 source entries within allowlist []
+[PASS] haraedo:CLM-000004 claim record within allowlist []
+[PASS] haraedo:CLM-000004 source entries within allowlist []
+[PASS] haraedo:CLM-000005 claim record within allowlist []
+[PASS] haraedo:CLM-000005 source entries within allowlist []
+[PASS] haraedo:CLM-000006 claim record within allowlist []
+[PASS] haraedo:CLM-000006 source entries within allowlist []
+[PASS] haraedo:CLM-000007 claim record within allowlist []
+[PASS] haraedo:CLM-000007 source entries within allowlist []
+[PASS] haraedo:CLM-000008 claim record within allowlist []
+[PASS] haraedo:CLM-000008 source entries within allowlist []
+[PASS] haraedo:CLM-000008 absence record within allowlist 
+[PASS] haraedo:CLM-000009 claim record within allowlist []
+[PASS] haraedo:CLM-000009 source entries within allowlist []
+[PASS] haraedo: relation set matches set()
+[PASS] haraedo:REL-000001 relation within allowlist []
+[PASS] haraedo:REL-000002 relation within allowlist []
+[PASS] haraedo:REL-000003 relation within allowlist []
+[PASS] haraedo:REL-000004 relation within allowlist []
+[PASS] amanoiwato: entity set matches v18 subjects 
+[PASS] amanoiwato:ENT-000001 entity within allowlist []
+[PASS] amanoiwato:ENT-000002 entity within allowlist []
+[PASS] amanoiwato:ENT-000003 entity within allowlist []
+[PASS] amanoiwato:ENT-000004 entity within allowlist []
+[PASS] amanoiwato:ENT-000005 entity within allowlist []
+[PASS] amanoiwato: dropped source records == allowlist {'SRC-000003', 'SRC-000004'}
+[PASS] amanoiwato: added source records == r5 allowlist set()
+[PASS] amanoiwato:SRC-000001 source within allowlist []
+[PASS] amanoiwato:SRC-000002 source within allowlist []
+[PASS] amanoiwato:CLM-000001 claim record within allowlist []
+[PASS] amanoiwato:CLM-000001 source entries within allowlist []
+[PASS] amanoiwato:CLM-000002 claim record within allowlist []
+[PASS] amanoiwato:CLM-000002 source entries within allowlist []
+[PASS] amanoiwato:CLM-000003 claim record within allowlist []
+[PASS] amanoiwato:CLM-000003 source entries within allowlist []
+[PASS] amanoiwato:CLM-000004 claim record within allowlist []
+[PASS] amanoiwato:CLM-000004 source entries within allowlist []
+[PASS] amanoiwato:CLM-000005 claim record within allowlist []
+[PASS] amanoiwato:CLM-000005 source entries within allowlist []
+[PASS] amanoiwato:CLM-000006 claim record within allowlist []
+[PASS] amanoiwato:CLM-000006 source entries within allowlist []
+[PASS] amanoiwato:CLM-000007 claim record within allowlist []
+[PASS] amanoiwato:CLM-000007 source entries within allowlist []
+[PASS] amanoiwato:CLM-000007 absence record within allowlist 
+[PASS] amanoiwato: relation set matches set()
+== K. diff-vs-v18.csv recompute (r2) ==
+[PASS] diff CSV header matches r2 schema ['theme', 'claim_id', 'statement_match', 'scope_match', 'basis_grade', 'conclusion_grade', 'public_quotations', 'source_refs', 'attribution', 'publication_scope', 'notes']
+[PASS] diff CSV row count is 28 (28)
+[PASS] diff CSV row seoritsuhime:CLM-000001 matches recompute 
+[PASS] diff CSV row seoritsuhime:CLM-000002 matches recompute 
+[PASS] diff CSV row seoritsuhime:CLM-000003 matches recompute 
+[PASS] diff CSV row seoritsuhime:CLM-000004 matches recompute 
+[PASS] diff CSV row seoritsuhime:CLM-000005 matches recompute 
+[PASS] diff CSV row seoritsuhime:CLM-000006 matches recompute 
+[PASS] diff CSV row seoritsuhime:CLM-000008 matches recompute 
+[PASS] diff CSV row seoritsuhime:CLM-000007 matches recompute 
+[PASS] diff CSV row seoritsuhime:CLM-000010 matches recompute 
+[PASS] diff CSV row seoritsuhime:CLM-000009 matches recompute 
+[PASS] diff CSV row seoritsuhime:CLM-000011 matches recompute 
+[PASS] diff CSV row seoritsuhime:CLM-000012 matches recompute 
+[PASS] diff CSV row haraedo:CLM-000001 matches recompute 
+[PASS] diff CSV row haraedo:CLM-000002 matches recompute 
+[PASS] diff CSV row haraedo:CLM-000003 matches recompute 
+[PASS] diff CSV row haraedo:CLM-000004 matches recompute 
+[PASS] diff CSV row haraedo:CLM-000005 matches recompute 
+[PASS] diff CSV row haraedo:CLM-000006 matches recompute 
+[PASS] diff CSV row haraedo:CLM-000007 matches recompute 
+[PASS] diff CSV row haraedo:CLM-000008 matches recompute 
+[PASS] diff CSV row haraedo:CLM-000009 matches recompute 
+[PASS] diff CSV row amanoiwato:CLM-000001 matches recompute 
+[PASS] diff CSV row amanoiwato:CLM-000002 matches recompute 
+[PASS] diff CSV row amanoiwato:CLM-000003 matches recompute 
+[PASS] diff CSV row amanoiwato:CLM-000004 matches recompute 
+[PASS] diff CSV row amanoiwato:CLM-000005 matches recompute 
+[PASS] diff CSV row amanoiwato:CLM-000006 matches recompute 
+[PASS] diff CSV row amanoiwato:CLM-000007 matches recompute 
+== L. r3 reading-basis consistency ==
+[PASS] seoritsuhime: no reading-presupposing phrase '名の音の近さ' 
+[PASS] seoritsuhime: no reading-presupposing phrase '同音に近い' 
+[PASS] seoritsuhime: no reading-presupposing phrase '読みの近い' 
+[PASS] haraedo: no reading-presupposing phrase '名の音の近さ' 
+[PASS] haraedo: no reading-presupposing phrase '同音に近い' 
+[PASS] haraedo: no reading-presupposing phrase '読みの近い' 
+[PASS] amanoiwato: no reading-presupposing phrase '名の音の近さ' 
+[PASS] amanoiwato: no reading-presupposing phrase '同音に近い' 
+[PASS] amanoiwato: no reading-presupposing phrase '読みの近い' 
+[PASS] seoritsuhime:ENT-000003 variants exclude unconfirmed reading 
+[PASS] haraedo:ENT-000002 variants exclude unconfirmed reading 
+[PASS] seoritsuhime:ENT-000002 keeps legitimate variant (Kojiki goddess) 
+[PASS] seoritsuhime:CLM-000007 scope enumerates basis (a)/(b)/(c) and weakness 
+[PASS] haraedo:CLM-000008 search_terms kept as search record 
+[PASS] haraedo:CLM-000008 note states term does not establish reading 
+== M. r4 text/interpretation separation (CLM-000007) ==
+[PASS] seoritsuhime: no deity-classification phrase '水の女神' 
+[PASS] seoritsuhime: no deity-classification phrase '水門の女神' 
+[PASS] haraedo: no deity-classification phrase '水の女神' 
+[PASS] haraedo: no deity-classification phrase '水門の女神' 
+[PASS] amanoiwato: no deity-classification phrase '水の女神' 
+[PASS] amanoiwato: no deity-classification phrase '水門の女神' 
+[PASS] seoritsuhime:CLM-000007 scope states role-similarity is interpretation 
+[PASS] seoritsuhime:CLM-000007 statement separates view existence from primary-source support 
+== N. r5 secondary-source traceability ==
+[PASS] seoritsuhime: Aoki Kigen not mentioned in public data 
+[PASS] haraedo: Aoki Kigen not mentioned in public data 
+[PASS] amanoiwato: Aoki Kigen not mentioned in public data 
+[PASS] seoritsuhime:CLM-000006 carries 2 source entries (r5 continuation added) (2)
+[PASS] seoritsuhime:CLM-000006 continuation quotation covers scope (c) second half (64 chars)
+[PASS] seoritsuhime:SRC-000006: URL reachable with expected description (HTTP 200)
+[PASS] seoritsuhime:SRC-000007: URL reachable with expected description (HTTP 200)
+== generated JSON SHA-256 (record) ==
+  399c412bc22bdb626770de9d16721a025554288fb553e4e2a333b00d87c76b22  seoritsuhime.public.json
+  629c4396f85bbe35e5e5a03fe05d5b6d36a6aad1a6f7173c15851ad656289ff0  haraedo.public.json
+  1a630235a681d700390ae1686c4aa92c6a6c76af7e0d7b68fd423f571bf09918  amanoiwato.public.json
+== result: ALL PASS ==
+--- end of verifier output ---
+verifier_exit_code: 0
+per_file_hashes_exit_code: 0
