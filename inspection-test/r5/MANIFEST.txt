@@ -1,0 +1,10 @@
+TEAM JOKER r5パッケージ base64分割ファイルの案内
+連結順序: part1 → part2 → part3（この順に連結してbase64デコードするとZIPが復元できます）
+ZIPファイル名: public-data-v2-candidate-r5-2026-12-05.zip
+ZIPサイズ: 129612 バイト
+ZIP SHA-256: ae76142e0139f1af90cf15c551ece84f7c2f127876a168d10ff87961d2db34ff
+分割数: 4
+- inspection-test/r5/public-data-v2-candidate-r5-2026-12-05.zip.b64.part1 (57981 chars, sha256 6bf800f71bfe30396c461dc2bbe1e0a868cec2b0ebadd87ea348d92485ed42b9)
+- inspection-test/r5/public-data-v2-candidate-r5-2026-12-05.zip.b64.part2 (57981 chars, sha256 53bedcc898dd7c3a11e9ee7e4cf04d69522c46b030198a4fc929446d8955535a)
+- inspection-test/r5/public-data-v2-candidate-r5-2026-12-05.zip.b64.part3 (57981 chars, sha256 1624752d5e79b2af256e3449ff2977cd4ff692518b6a1b08f1a87345e2d965bd)
+- inspection-test/r5/public-data-v2-candidate-r5-2026-12-05.zip.b64.part4 (1147 chars, sha256 39b4e69a4ae6ca9f157df04ef482104d4d88e7b72c2f1ac891786b74fda5583a)
