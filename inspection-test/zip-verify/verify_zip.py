@@ -11,7 +11,8 @@ Reads job.json next to this script:
 
 Writes results/<name>/result.txt and exits 0 only if every check passes.
 """
-import base64, hashlib, json, sys, zipfile
+import base64, hashlib, json, os, sys, zipfile
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]  # repo root (inspection-test/ is at root)
@@ -23,6 +24,10 @@ def main() -> int:
     out_dir = HERE / "results" / name
     out_dir.mkdir(parents=True, exist_ok=True)
     lines, ok = [], True
+    lines.append(f"job: {name}")
+    lines.append(f"verified_at_utc: {datetime.now(timezone.utc).isoformat()}")
+    lines.append(f"commit: {os.environ.get('GITHUB_SHA', 'local')}")
+    lines.append(f"run_id: {os.environ.get('GITHUB_RUN_ID', 'local')}")
     def check(label, cond, detail=""):
         nonlocal ok
         lines.append(f"{'PASS' if cond else 'FAIL'}: {label}" + (f" ({detail})" if detail else ""))
@@ -40,6 +45,13 @@ def main() -> int:
     with zipfile.ZipFile(tmp_zip) as z:
         bad = z.testzip()
         names = [n for n in z.namelist() if not n.endswith("/")]
+        unsafe = [n for n in names if n.startswith("/") or ".." in Path(n).parts]
+        check("no path traversal entries", not unsafe, ", ".join(unsafe) if unsafe else "all safe")
+        if unsafe:
+            lines.append("RESULT: FAIL")
+            (out_dir / "result.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+            print("\n".join(lines))
+            return 1
         z.extractall(extract_dir)
     check("zip integrity", bad is None, f"{len(names)} files")
 
