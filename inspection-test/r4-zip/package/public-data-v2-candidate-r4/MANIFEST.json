@@ -1,0 +1,95 @@
+{
+  "package": "public-data-v2-candidate-r4",
+  "date": "2026-12-05",
+  "note": "パッケージ内ファイルのSHA-256一覧（MANIFEST.json自身は対象外）。r4はソラのr3再検収（2026-12-05、追加確認2点）への対応版。生成JSONは瀬織津姫のみr3から変更（CLM-000007のstatement提示水準の見直しとscopeの本文記述・解釈の分離）、祓戸・天岩戸は無変更。検証は全637項目PASS。",
+  "files": {
+    "PACKAGE.md": {
+      "sha256": "82b60775efc1fab298460bcaf7c4185d3fa160bbaa1fb93927a205931fa4afba",
+      "bytes": 22398
+    },
+    "README.md": {
+      "sha256": "78b12a612a1fb828b7c6a32193761ec837c350d051b37b10eb47404a32f72159",
+      "bytes": 9304
+    },
+    "amanoiwato.public.json": {
+      "sha256": "1a630235a681d700390ae1686c4aa92c6a6c76af7e0d7b68fd423f571bf09918",
+      "bytes": 14472
+    },
+    "apply_r1_fixes.py": {
+      "sha256": "bb79ce2961f210c0d3f1e6984c321a5aced659fdd1d580a4bf2dce72071b9b85",
+      "bytes": 10140
+    },
+    "apply_r2_fixes.py": {
+      "sha256": "0c68c4353dcd1d41af574d8e4a5ad7f0fefa6f2f233e40003d5bd5aa3ec2f87e",
+      "bytes": 4180
+    },
+    "apply_r3_fixes.py": {
+      "sha256": "a407d574af22dc03e70c19109a80e1aaaf97ba3185b7b80f1cfaca21a9461d36",
+      "bytes": 9605
+    },
+    "apply_r4_fixes.py": {
+      "sha256": "14e6926c503623cb5fbe3b4e61b2f06206e4872c25fead6f9f5360569228eb98",
+      "bytes": 7859
+    },
+    "claims-included-excluded.csv": {
+      "sha256": "fe41646982e4d04f0ae8808d39e00a5529d0b3541f3fc5501614eb28e3596b53",
+      "bytes": 6419
+    },
+    "claims-included-excluded.md": {
+      "sha256": "6d0a7fda8b1081cb01923bffa9ef88a900bf3fe46c807927a53614adbb2480a3",
+      "bytes": 6112
+    },
+    "diff-vs-v18.csv": {
+      "sha256": "70c3098a75cec4b22f06222bcb9f8795cc0577b4996c0eaa97f1ce846fb2c78c",
+      "bytes": 10745
+    },
+    "emit_diff_csv.py": {
+      "sha256": "a5e358a274e5f0d72770a07643265b7a2b0e13fccfb301113fc18c5f3ef5ed23",
+      "bytes": 12869
+    },
+    "emit_rights_ledger_v2.py": {
+      "sha256": "4bd2386c348ab8eeceb4b5d5eeb54a48e6eb19e0c6d86ead42aaea890ed813e9",
+      "bytes": 10074
+    },
+    "generate_public_data_v2.py": {
+      "sha256": "f0955d94a60d4ac425b1bdb50bc55759fc984d5a02bc92070034af2a6f39d3e4",
+      "bytes": 47628
+    },
+    "generation-report.md": {
+      "sha256": "c9336e54fe4df96c54c2d0607580caba2542cd8cbc41d279feb1f023bfcab0d7",
+      "bytes": 33489
+    },
+    "haraedo.public.json": {
+      "sha256": "629c4396f85bbe35e5e5a03fe05d5b6d36a6aad1a6f7173c15851ad656289ff0",
+      "bytes": 31437
+    },
+    "history-mapping.csv": {
+      "sha256": "9a2244693bf0df7d46597c36b8584ea2825b1ba5a51a47986c30e974dffeda5b",
+      "bytes": 34516
+    },
+    "quotation-review.json": {
+      "sha256": "8fe535ddaec2d5b000da3c2055d424ba489479e768031ceee6d561f51f7e7081",
+      "bytes": 27419
+    },
+    "rights-ledger.json": {
+      "sha256": "3841b1c3b543823e827c3eb421a32436474f4708d4556b8394f8a063f520b44a",
+      "bytes": 9393
+    },
+    "seoritsuhime.public.json": {
+      "sha256": "0915bc477d3a62a61462710b3c1fdebc3617792ddf6ea9631ddc6cbe23caa24c",
+      "bytes": 36146
+    },
+    "sora-resubmission-draft.md": {
+      "sha256": "32eb46b7891b9ae4eb64acf6ef164ca6af7fac7f18352bd8ee615726e5098a0d",
+      "bytes": 6661
+    },
+    "verification-result.txt": {
+      "sha256": "667c3054d6b5e0832b56070272d9713b7124f036fd21ac71aa2196991f84bb28",
+      "bytes": 39667
+    },
+    "verify_public_package_v2.py": {
+      "sha256": "b4c68fc6a722a6d7dc2510acb2fc95d534944cedd18c3cd3352901929d39f467",
+      "bytes": 47134
+    }
+  }
+}

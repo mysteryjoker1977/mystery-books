@@ -1,0 +1,848 @@
+{
+ "theme": "seoritsuhime",
+ "derived_from": "phase0-snapshot-v18-2026-12-05",
+ "entities": [
+  {
+   "id": "seoritsuhime:ENT-000001",
+   "kind": "deity",
+   "name": "瀬織津比咩",
+   "display_name": "瀬織津姫",
+   "name_variants": [
+    "瀬織津姫",
+    "セオリツヒメ"
+   ],
+   "name_basis_claim_ids": [
+    "seoritsuhime:CLM-000001"
+   ],
+   "display_name_basis_claim_ids": [],
+   "display_name_note": "本ページ内の表示上の名称です。",
+   "summary": "大祓詞に現れる祓戸の神の一柱。",
+   "summary_basis_claim_ids": [
+    "seoritsuhime:CLM-000001"
+   ]
+  },
+  {
+   "id": "seoritsuhime:ENT-000002",
+   "kind": "deity",
+   "name": "速秋津比賣",
+   "display_name": "速秋津比売",
+   "name_variants": [
+    "速秋津比売神",
+    "ハヤアキツヒメ",
+    "速秋津比売"
+   ],
+   "name_basis_claim_ids": [
+    "seoritsuhime:CLM-000006"
+   ],
+   "display_name_basis_claim_ids": [
+    "seoritsuhime:CLM-000006"
+   ],
+   "summary": "古事記に現れる水門の神。",
+   "summary_basis_claim_ids": [
+    "seoritsuhime:CLM-000006"
+   ]
+  },
+  {
+   "id": "seoritsuhime:ENT-000003",
+   "kind": "deity",
+   "name": "速開都咩",
+   "display_name": "速開都咩",
+   "name_variants": [],
+   "name_basis_claim_ids": [
+    "seoritsuhime:CLM-000008"
+   ],
+   "name_note": "代表表記は延喜式巻八TEI本文の表記「速開都咩」。読み「ハヤアキツヒメ」は根拠が確認できていないため、別名（name_variants）には含めていない。",
+   "display_name_basis_claim_ids": [
+    "seoritsuhime:CLM-000008"
+   ],
+   "display_name_note": "表示名も延喜式巻八TEI本文で確認できる表記「速開都咩」に従う。",
+   "summary": "大祓詞に現れる祓戸の神の一柱。",
+   "summary_basis_claim_ids": [
+    "seoritsuhime:CLM-000008"
+   ]
+  },
+  {
+   "id": "seoritsuhime:ENT-000004",
+   "kind": "deity",
+   "name": "気吹戸主",
+   "display_name": "気吹戸主",
+   "name_variants": [
+    "伊吹戸主",
+    "イブキドヌシ"
+   ],
+   "name_basis_claim_ids": [
+    "seoritsuhime:CLM-000012"
+   ],
+   "display_name_basis_claim_ids": [
+    "seoritsuhime:CLM-000012"
+   ],
+   "summary": "大祓詞に現れる祓戸の神の一柱。",
+   "summary_basis_claim_ids": [
+    "seoritsuhime:CLM-000012"
+   ]
+  },
+  {
+   "id": "seoritsuhime:ENT-000005",
+   "kind": "deity",
+   "name": "速佐須良比咩",
+   "display_name": "速佐須良比咩",
+   "name_variants": [
+    "ハヤサスラヒメ"
+   ],
+   "name_basis_claim_ids": [
+    "seoritsuhime:CLM-000012"
+   ],
+   "display_name_basis_claim_ids": [
+    "seoritsuhime:CLM-000012"
+   ],
+   "summary": "大祓詞に現れる祓戸の神の一柱。",
+   "summary_basis_claim_ids": [
+    "seoritsuhime:CLM-000012"
+   ]
+  },
+  {
+   "id": "seoritsuhime:ENT-000006",
+   "kind": "concept",
+   "name": "祓戸四神",
+   "display_name": "祓戸四神",
+   "name_variants": [
+    "祓戸大神",
+    "祓戸の神々"
+   ],
+   "name_basis_claim_ids": [],
+   "name_note": "後世の呼称による編集上のグループ名。大祓詞の本文が「祓戸四神」と明示するわけではないため、代表表記の根拠はClaimではなく本ノートに記録する。",
+   "display_name_basis_claim_ids": [],
+   "display_name_note": "本ページ内の表示上の名称です。",
+   "summary": "大祓詞にこの順序で並んで現れる4柱（瀬織津比咩・速開都咩・気吹戸主・速佐須良比咩）の総称（編集上の分類）。4柱が祓の過程を分担するという読みは解釈であり、本ファイルの記述Claimには含めない（祓戸ファイルの解釈Claimで扱う）。",
+   "summary_basis_claim_ids": [
+    "seoritsuhime:CLM-000012"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "seoritsuhime:SRC-000001",
+   "title": "古事記",
+   "kind": "literature",
+   "established": "712年成立",
+   "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+   "text_quality_default": "A"
+  },
+  {
+   "id": "seoritsuhime:SRC-000002",
+   "title": "日本書紀",
+   "kind": "literature",
+   "established": "720年成立",
+   "edition": "『訓読日本書紀』（岩波文庫、黒板勝美編）を底本とする全文テキスト（雲居の文庫がCC0で配布するOCRテキスト）",
+   "text_quality_default": "B",
+   "quality_note": "OCR由来テキストのため品質B。重要な引用は校訂本との照合を前提とする。"
+  },
+  {
+   "id": "seoritsuhime:SRC-000003",
+   "title": "大祓詞（延喜式巻八所収）",
+   "kind": "literature",
+   "established": "延喜式は927年完成",
+   "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+   "text_quality_default": "A",
+   "attribution": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+   "url": "https://khirin-t.rekihaku.ac.jp/engishiki/viewer/8/"
+  },
+  {
+   "id": "seoritsuhime:SRC-000004",
+   "title": "倭姫命世記（神道五部書の一つ、国史大系第7巻所収）",
+   "kind": "literature",
+   "established": "鎌倉時代中期の編纂とされる（書中では神護景雲2年・禰宜五月麻呂の撰と伝えるが仮託）",
+   "edition": "『国史大系』第7巻（経済雑誌社、明治31年）国立国会図書館デジタルコレクション",
+   "text_quality_default": "B",
+   "url": "https://dl.ndl.go.jp/info:ndljp/pid/991097"
+  }
+ ],
+ "claims": [
+  {
+   "id": "seoritsuhime:CLM-000001",
+   "type": "description",
+   "statement": "大祓詞に「瀬織津比咩」の名が現れる",
+   "scope": "対象は大祓詞（延喜式巻八所収の祝詞）の本文。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "seoritsuhime:ENT-000001"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査において一次資料を直接照合して登録"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "seoritsuhime:SRC-000003",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "瀬織津比咩",
+     "original_text": "佐久那太理〈尓〉落〈多支川〉速川〈能〉瀬坐瀬織津比咩〈止〉云神"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "seoritsuhime:CLM-000002",
+   "type": "description",
+   "statement": "大祓詞では、瀬織津比咩は高山・短山の末から落ちる速川の瀬に坐し、大海原へ持ち出すと記される",
+   "scope": "対象は大祓詞の本文の直接の記述（所在・神名・動作）に限る。前段に列挙される罪（天津罪・国津罪）と「持ち出す」動作との対応づけは本文の直接記述ではなく、解釈Claimで扱う（本ファイルのCLM-000011、および祓戸四神の機能的連鎖を扱う祓戸ファイルの解釈Claim）。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "seoritsuhime:ENT-000001"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査において一次資料を直接照合して登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：本文の語と文脈に合わせて文面を整理（原文にない解釈語を外し、動詞を原文の表記に寄せた）"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：引用を直前の文脈まで広げ、箇所表記を訂正。罪の列挙との関係は注記で明示し、直接記述と解釈の境界を示した"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：文面を本文の直接記述（所在・神名・動作）に限定し、罪との対応づけは解釈の Claim で扱う形に整理。評価は変更なし"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "seoritsuhime:SRC-000003",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "瀬織津比咩",
+     "original_text": "坐瀬織津比咩〈止〉云神、大海原〈尓〉持出〈奈武〉",
+     "source_note": "引用は「遺罪」から始まる直前の文脈まで広げた。罪の列挙（天津罪・国津罪）は同祝詞の前段にあり、この引用では「遺罪」として受ける。原文は瀬織津比咩の動作を直接記すもので、「列挙される罪を大海原へ持ち出す」という目的語の結びつけは、列挙と祓いの流れを読む解釈である。"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "seoritsuhime:CLM-000003",
+   "type": "description",
+   "statement": "大祓詞は、現存する形では延喜式に収録されて伝わる",
+   "scope": "対象は延喜式巻八の収録事実。祝詞自体の成立時期の主張は含まない。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "seoritsuhime:ENT-000001"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査で確認して登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：底本本文から直接示せない成立年代の記述を文面から外し、収録の事実に絞った"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "seoritsuhime:SRC-000003",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓冒頭",
+     "original_text": "六月晦大祓〈十二月准此、〉集侍親王・諸王・諸臣・百官人等、諸聞食〈止〉宣"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "seoritsuhime:CLM-000004",
+   "type": "absence",
+   "statement": "古事記・日本書紀の本文に「瀬織津姫」「瀬織津比咩」および読みの表記ゆれの名は現れない",
+   "scope": "対象は古事記（全3巻）と日本書紀（全30巻）の本文。確認に用いたテキストの品質は、古事記がA（校註本ベース）、日本書紀がB（OCR由来）であり、不在の判定はこの品質区分を前提とする。特に日本書紀側はOCRの認識漏れの可能性を排除できないため、不在の主張は「確認に用いた現行テキストで確認できる範囲」に限る。この範囲を超えて「古代の記録に一切ない」とは主張しない。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "seoritsuhime:ENT-000001"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "B",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査において、原典テキストの全文検索と目視照合を実施して登録"
+     },
+     {
+      "date": "2026-12-03",
+      "trigger": "inspection_fix",
+      "basis_grade": "B",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠にOCR由来のテキスト（品質B）を含むため、評価ルールに基づき根拠評価をAからBへ変更"
+     }
+    ]
+   },
+   "sources": [],
+   "absence_record": {
+    "method": "全文検索と目視照合",
+    "search_terms": [
+     "瀬織津姫",
+     "瀬織津比咩",
+     "セオリツヒメ"
+    ],
+    "checked_at": "2026-11-30",
+    "checked_sources": [
+     {
+      "source_id": "seoritsuhime:SRC-000001",
+      "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+      "range": "全巻",
+      "evidence_type": "literature",
+      "text_quality": "A"
+     },
+     {
+      "source_id": "seoritsuhime:SRC-000002",
+      "edition": "『訓読日本書紀』（岩波文庫、黒板勝美編）を底本とする全文テキスト（雲居の文庫がCC0で配布するOCRテキスト）",
+      "range": "全30巻",
+      "evidence_type": "literature",
+      "text_quality": "B"
+     }
+    ]
+   }
+  },
+  {
+   "id": "seoritsuhime:CLM-000005",
+   "type": "absence",
+   "statement": "祓戸の神のうち、瀬織津比咩・気吹戸主・速佐須良比咩の名は古事記・日本書紀の本文に現れない",
+   "scope": "対象は古事記（全3巻）と日本書紀（全30巻）の本文。確認に用いたテキストの品質は、古事記がA（校註本ベース）、日本書紀がB（OCR由来）であり、不在の判定はこの品質区分を前提とする。特に日本書紀側はOCRの認識漏れの可能性を排除できないため、不在の主張は「確認に用いた現行テキストで確認できる範囲」に限る。速開都咩の別表記については、古事記に「速」で始まる神名の速秋津比売が現れるため本Claimの対象に含めない（同一視は別途CLM-000007で扱う）。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "seoritsuhime:ENT-000001",
+    "seoritsuhime:ENT-000004",
+    "seoritsuhime:ENT-000005"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "B",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査で確認して登録（不在は集団レベルの現象として記録）"
+     },
+     {
+      "date": "2026-12-03",
+      "trigger": "inspection_fix",
+      "basis_grade": "B",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠にOCR由来のテキスト（品質B）を含むため、評価ルールに基づき根拠評価をAからBへ変更"
+     },
+     {
+      "date": "2026-12-03",
+      "trigger": "publication_withdrawn",
+      "basis_grade": "B",
+      "conclusion_grade": null,
+      "summary": "公開判断：根拠の権利確認が済むまで公開を見送り（2026-12-03）。Claim登録と評価は変更なし。権利確認ができれば公開対象に復帰する"
+     }
+    ]
+   },
+   "sources": [],
+   "absence_record": {
+    "method": "全文検索と目視照合",
+    "search_terms": [
+     "瀬織津姫",
+     "瀬織津比咩",
+     "気吹戸主",
+     "伊吹戸主",
+     "速佐須良比咩"
+    ],
+    "checked_at": "2026-11-30",
+    "checked_sources": [
+     {
+      "source_id": "seoritsuhime:SRC-000001",
+      "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+      "range": "全巻",
+      "evidence_type": "literature",
+      "text_quality": "A"
+     },
+     {
+      "source_id": "seoritsuhime:SRC-000002",
+      "edition": "『訓読日本書紀』（岩波文庫、黒板勝美編）を底本とする全文テキスト（雲居の文庫がCC0で配布するOCRテキスト）",
+      "range": "全30巻",
+      "evidence_type": "literature",
+      "text_quality": "B"
+     }
+    ]
+   }
+  },
+  {
+   "id": "seoritsuhime:CLM-000006",
+   "type": "description",
+   "statement": "古事記に「速秋津比賣」の名が現れる（現代の通用表記は速秋津比売）",
+   "scope": "対象は古事記の本文。大祓詞の速開都咩との同一性は主張しない。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "seoritsuhime:ENT-000002"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査で確認して登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：範囲の記述で神を指す表記を、採用本文の表記に統一。評価は変更なし"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "seoritsuhime:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+     "location": "古事記上巻・神生みの段",
+     "original_notation": "速秋津比賣",
+     "original_text": "水戸の神、名は速秋津日子の神、次に妹速秋津比賣の神を生みたまひき"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "seoritsuhime:CLM-000008",
+   "type": "description",
+   "statement": "大祓詞（延喜式巻八の採用本文）に「速開都咩」の名が現れる",
+   "scope": "対象は大祓詞の本文。古事記の速秋津比売との同一性は主張しない。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "seoritsuhime:ENT-000003"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査において一次資料を直接照合して登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：別版テキストの表記例を出典として追加した"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：別版の表記についての断定をやめ、特定の転写における表記に限定。出典の再現性が欠けるため、公開根拠としての採用は保留と明示した"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠の注記についても同趣旨に整理（断定をやめ、転写における表記に限定し、公開根拠としての採用は保留と明示）"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：Claimは保留とせず、命題を採用本文での出現に限定する判断とした。転写の記録は公開されない研究記録に移し、評価は変更なし"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "seoritsuhime:SRC-000003",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "速開都咩",
+     "original_text": "座〈須〉速開都咩〈止〉云神、持可可呑〈弖牟〉",
+     "source_note": "延喜式巻八TEI本文の表記は「速開都咩」。"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "seoritsuhime:CLM-000007",
+   "type": "interpretation",
+   "statement": "大祓詞の『速開都咩』と古事記の『速秋津比賣』を同一神とする見方（事典類に同一の神として記述するものがある）については、根拠として確認できるのは神名の表記の一部（「速」）の共通と、水に関わる役割の類似（解釈）にとどまり、一次資料から同一性は導けない",
+   "scope": "根拠として確認できるのは次の範囲に限る。(a) 両名とも「速」で始まる神名であること。(b) 大祓詞の速開都咩は、海へ持ち出された罪を呑む神として記されること（根拠CLM-000008）。(c) 古事記の速秋津比賣は、速秋津日子とともに「水戸の神」とされ、河海を持ち分けて水分の神々を生んだと記されること（根拠CLM-000006）。なお、(b)(c)の記述から両者を水に関わる神とみなし、その役割に類似を認めるのは解釈であり、根拠は神名の表記の一部（「速」）の共通と、その解釈上の類似にとどまる。仮説としては弱い。「速開都咩」の読みは、確認した資料（歴博TEI校訂本文・研究資料）では明記されておらず、読みの一致は根拠として確定できない。同一視は後世の事典類の記述などに見られるが、別の神と考える見方もあり、二次資料の扱いも割れている。一次資料に同一と明示する記述はない。同一視の可否は未確定のまま扱う。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "seoritsuhime:ENT-000003",
+    "seoritsuhime:ENT-000002"
+   ],
+   "basis_claim_ids": [
+    "seoritsuhime:CLM-000008",
+    "seoritsuhime:CLM-000006"
+   ],
+   "evaluation": {
+    "basis_grade": "C",
+    "conclusion_grade": "unresolved",
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "C",
+      "conclusion_grade": "unresolved",
+      "summary": "先行調査の結論どおり、同一性は未確定として登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "C",
+      "conclusion_grade": "unresolved",
+      "summary": "検収時の見直し：類似名の存在は同一性の証明にならないため、断定文から仮説の提示へ書き換えた。根拠C・未解決は維持"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "C",
+      "conclusion_grade": "unresolved",
+      "summary": "検収時の見直し：表記の位置づけを明示する形に改め、確立した別名とは読めない文面にした。根拠C・未解決は維持"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "seoritsuhime:SRC-000003",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "速開都咩",
+     "original_text": "座〈須〉速開都咩〈止〉云神、持可可呑〈弖牟〉"
+    },
+    {
+     "source_id": "seoritsuhime:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+     "location": "古事記上巻・神生みの段",
+     "original_notation": "速秋津比賣",
+     "original_text": "次に妹速秋津比賣の神を生みたまひき"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "seoritsuhime:CLM-000010",
+   "type": "description",
+   "statement": "『倭姫命世記』に、荒祭宮の祭神（天照大神の荒魂）について「一名瀨織津比咩」と記される",
+   "scope": "対象は『倭姫命世記』（国史大系第7巻所収）。成立は鎌倉時代中期とされる。古代の資料にこの結びつきがあることは主張しない。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "seoritsuhime:ENT-000001"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "B",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "C",
+      "conclusion_grade": null,
+      "summary": "先行調査の評価（確信度C）を引き継いで登録"
+     },
+     {
+      "date": "2026-12-03",
+      "trigger": "inspection_fix",
+      "basis_grade": "B",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠資料を『倭姫命世記』（国史大系第7巻）に特定し、照合記録に基づき根拠評価をCからBへ変更"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "seoritsuhime:SRC-000004",
+     "evidence_type": "literature",
+     "text_quality": "B",
+     "edition": "『国史大系』第7巻（経済雑誌社、明治31年）国立国会図書館デジタルコレクション",
+     "location": "倭姫命世記・荒祭宮の祭神に関する段",
+     "original_notation": "瀨織津比咩",
+     "original_text": "一名瀨織津比咩神",
+     "source_note": "先行調査（2026-11-29）で国史大系第7巻のデジタルテキストを検索し、該当句を直接確認した記録に基づく"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "seoritsuhime:CLM-000009",
+   "type": "interpretation",
+   "statement": "瀬織津姫と伊勢神宮の荒御魂との結びつきは、中世伊勢神道の文献に見られることから、中世に形成された可能性がある。ただし、中世以前の資料を網羅的に確認できておらず、成立時期は確定できない",
+   "scope": "土台はCLM-000010（中世文献への出現）とCLM-000004（記紀本文に名が現れないこと）。中世より前の資料の網羅的な不在確認までは行っていないため、格付けは可能性に留める。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "seoritsuhime:ENT-000001"
+   ],
+   "basis_claim_ids": [
+    "seoritsuhime:CLM-000010",
+    "seoritsuhime:CLM-000004"
+   ],
+   "evaluation": {
+    "basis_grade": "C",
+    "conclusion_grade": "possible",
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "C",
+      "conclusion_grade": "possible",
+      "summary": "先行調査の評価（確信度C）を引き継いで登録"
+     },
+     {
+      "date": "2026-12-03",
+      "trigger": "inspection_correction",
+      "basis_grade": "C",
+      "conclusion_grade": "possible",
+      "summary": "検収指摘により、文の断定形を格付け（可能性）に合わせて修正。評価は変更なし"
+     },
+     {
+      "date": "2026-12-05",
+      "trigger": "inspection_correction",
+      "basis_grade": "C",
+      "conclusion_grade": "possible",
+      "summary": "検収時の見直し：調査範囲を超える否定の断定を解消し、中世の文献で確認できることと成立時期は確定できないことを明示する文面に修正。評価は変更なし"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "seoritsuhime:SRC-000004",
+     "evidence_type": "literature",
+     "text_quality": "B",
+     "edition": "『国史大系』第7巻（経済雑誌社、明治31年）国立国会図書館デジタルコレクション",
+     "location": "倭姫命世記・荒祭宮の祭神に関する段",
+     "original_notation": "瀨織津比咩",
+     "original_text": "一名瀨織津比咩神",
+     "source_note": "根拠資料の特定は進んだが、先行調査の総合評価（確信度C）を維持し、根拠評価は変更しない"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "seoritsuhime:CLM-000011",
+   "type": "interpretation",
+   "statement": "瀬織津比咩は、記紀とは別の祝詞・祭祀の体系に属する祓の神と位置づけられる",
+   "scope": "先行調査の公開記事（2026-11-30）の中心的な読み。解釈部分のみを主張する。記述部分は土台の記述Claimに委ねる（大祓詞への出現：CLM-000001、大海原へ持ち出す動作の記述：CLM-000002、記紀本文への不在：CLM-000004）。CLM-000002の「持ち出す」動作が、前段に列挙される罪（天津罪・国津罪）への対応であるという読みは、本Claimの解釈の一部であり、本文の直接記述ではない。不在そのものが意図的な削除を意味しない点を含む。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "seoritsuhime:ENT-000001"
+   ],
+   "basis_claim_ids": [
+    "seoritsuhime:CLM-000001",
+    "seoritsuhime:CLM-000002",
+    "seoritsuhime:CLM-000004"
+   ],
+   "evaluation": {
+    "basis_grade": "C",
+    "conclusion_grade": "likely",
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": "likely",
+      "summary": "先行調査の結論（最終承認を経て公開済みの読み）を引き継いで登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "C",
+      "conclusion_grade": "likely",
+      "summary": "検収時の見直し：前段を確認可能な記述に絞り、位置づけは解釈として、根拠をAからCへ引き下げた"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "C",
+      "conclusion_grade": "likely",
+      "summary": "検収時の見直し：文面を解釈部分だけに整理し、確認可能な記述部分は土台の記述 Claim に委ねる形にした。根拠C・結論は維持"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "C",
+      "conclusion_grade": "likely",
+      "summary": "検収時の見直し：土台の記述 Claim の限定に合わせ、範囲の参照表現を改め、罪との対応づけが本 Claim の解釈であることを明示。文面・評価は変更なし"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "seoritsuhime:SRC-000003",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "瀬織津比咩",
+     "original_text": "坐瀬織津比咩〈止〉云神、大海原〈尓〉持出〈奈武〉",
+     "source_note": "引用は、土台の記述 Claim（CLM-000002）と同一の箇所・文節を採った（対応表v3の扱いを採用）。"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "seoritsuhime:CLM-000012",
+   "type": "description",
+   "statement": "大祓詞では、瀬織津比咩・速開都咩・気吹戸主・速佐須良比咩の4柱の名が、この順序で並んで現れる",
+   "scope": "対象は大祓詞の本文の記述。「祓戸四神」という呼称自体は後世のもので、本文の明示ではない（グループ化はREL-000001で編集分類として扱う）。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "seoritsuhime:ENT-000001",
+    "seoritsuhime:ENT-000003",
+    "seoritsuhime:ENT-000004",
+    "seoritsuhime:ENT-000005",
+    "seoritsuhime:ENT-000006"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "先行調査において一次資料を直接照合して登録"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：記述 Claim として神名の列挙に絞り、箇所表記も訂正。役割と連鎖の解釈は解釈 Claim が担う形に整理"
+     },
+     {
+      "date": "2026-12-04",
+      "trigger": "inspection_correction",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠の引用表記の誤記を、引用原文の表記に合わせて訂正。評価は変更なし"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "seoritsuhime:SRC-000003",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "出典：デジタル延喜式（国立歴史民俗博物館 khirin）『延喜式』巻八「祝詞」六月晦大祓、校訂本文。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）",
+     "location": "延喜式巻八・六月晦大祓",
+     "original_notation": "瀬織津比咩・速開都咩・気吹戸主・速佐須良比咩",
+     "original_text": "坐瀬織津比咩〈止〉云神…座〈須〉速開都咩〈止〉云神…気吹戸主〈止〉云神…速佐須良比咩〈登〉云神",
+     "source_note": "この引用は原文の連続箇所ではなく、4柱の名を示す部分だけを「…」でつないだ再抜粋である。省略した箇所の原文：①「、大海原〈尓〉持出〈奈武〉、如此持出往〈波〉、荒塩之塩〈乃〉八百道〈乃〉八塩道之塩〈乃〉八百会〈尓〉」②「、持可可呑〈弖牟〉、如此〈久〉可可呑〈弖波〉、気吹戸坐〈須〉」③「、根国・底之国〈尓〉気吹放〈弖牟〉、如此〈久〉気吹放〈弖波〉、根国・底之国〈尓〉坐」。各柱の役割の原文は、個別の Claim の引用で別途示される。"
+    }
+   ],
+   "absence_record": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "seoritsuhime:REL-000001",
+   "kind": "member_of",
+   "from_entity_id": "seoritsuhime:ENT-000001",
+   "to_entity_id": "seoritsuhime:ENT-000006",
+   "basis_type": "editorial",
+   "basis_claim_ids": [
+    "seoritsuhime:CLM-000001",
+    "seoritsuhime:CLM-000012"
+   ],
+   "note": "祓戸四神（グループ実体）への所属。大祓詞に4柱が並んで現れることに基づく編集上のグループ化であり、「祓戸四神」という括り自体は後世の呼称。本文の明示的な所属表示ではない。同一視などの解釈は含まない。",
+   "editorial_reason": "大祓詞で連鎖して現れる4柱を、読者の理解のために1グループとして整理するため"
+  }
+ ]
+}

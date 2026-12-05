@@ -1,0 +1,430 @@
+{
+ "theme": "amanoiwato",
+ "derived_from": "phase0-snapshot-v18-2026-12-05",
+ "entities": [
+  {
+   "id": "amanoiwato:ENT-000001",
+   "kind": "deity",
+   "name": "天照大御神",
+   "display_name": "天照大御神",
+   "name_variants": [
+    "アマテラス"
+   ],
+   "name_basis_claim_ids": [
+    "amanoiwato:CLM-000001"
+   ],
+   "display_name_basis_claim_ids": [
+    "amanoiwato:CLM-000001"
+   ],
+   "summary": "古事記・日本書紀の天岩戸神話に現れる女神。",
+   "summary_basis_claim_ids": [
+    "amanoiwato:CLM-000001",
+    "amanoiwato:CLM-000004"
+   ]
+  },
+  {
+   "id": "amanoiwato:ENT-000002",
+   "kind": "deity",
+   "name": "須佐之男命",
+   "display_name": "須佐之男命",
+   "name_variants": [
+    "スサノオ"
+   ],
+   "name_basis_claim_ids": [
+    "amanoiwato:CLM-000001"
+   ],
+   "display_name_basis_claim_ids": [
+    "amanoiwato:CLM-000001"
+   ],
+   "summary": "古事記の天岩戸神話で、天照大御神が隠れるきっかけとなる乱行を行った神。",
+   "summary_basis_claim_ids": [
+    "amanoiwato:CLM-000001"
+   ]
+  },
+  {
+   "id": "amanoiwato:ENT-000003",
+   "kind": "deity",
+   "name": "天宇受売命",
+   "display_name": "天宇受売命",
+   "name_variants": [
+    "アメノウズメ"
+   ],
+   "name_basis_claim_ids": [
+    "amanoiwato:CLM-000002"
+   ],
+   "display_name_basis_claim_ids": [
+    "amanoiwato:CLM-000002"
+   ],
+   "summary": "古事記の天岩戸神話で、岩屋の前で舞った女神。",
+   "summary_basis_claim_ids": [
+    "amanoiwato:CLM-000002"
+   ]
+  },
+  {
+   "id": "amanoiwato:ENT-000004",
+   "kind": "deity",
+   "name": "天手力男神",
+   "display_name": "天手力男神",
+   "name_variants": [
+    "タヂカラオ"
+   ],
+   "name_basis_claim_ids": [
+    "amanoiwato:CLM-000003"
+   ],
+   "display_name_basis_claim_ids": [
+    "amanoiwato:CLM-000003"
+   ],
+   "summary": "古事記の天岩戸神話で、天照大御神を岩屋から引き出した神。",
+   "summary_basis_claim_ids": [
+    "amanoiwato:CLM-000003"
+   ]
+  },
+  {
+   "id": "amanoiwato:ENT-000005",
+   "kind": "event",
+   "name": "天岩戸神話",
+   "display_name": "天岩戸神話",
+   "name_variants": [
+    "天岩屋戸",
+    "天石屋戸",
+    "天石窟",
+    "天の石屋戸",
+    "アマノイワト"
+   ],
+   "name_basis_claim_ids": [],
+   "name_note": "岩戸の名称は資料により表記が異なる（古事記は天の石屋戸、日本書紀は天石窟・天石窟戸）。本項では一般的な総称「天岩戸神話」を代表名とする。",
+   "display_name_basis_claim_ids": [],
+   "display_name_note": "本ページ内の表示上の名称です。",
+   "summary": "天照大御神が岩屋に隠れ、天宇受売命の舞と天手力男神の引き出しによって出てくる神話のエピソード。",
+   "summary_basis_claim_ids": [
+    "amanoiwato:CLM-000001",
+    "amanoiwato:CLM-000002",
+    "amanoiwato:CLM-000003"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "amanoiwato:SRC-000001",
+   "title": "古事記",
+   "kind": "literature",
+   "established": "712年成立",
+   "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+   "text_quality_default": "A"
+  },
+  {
+   "id": "amanoiwato:SRC-000002",
+   "title": "日本書紀",
+   "kind": "literature",
+   "established": "720年成立",
+   "edition": "『訓読日本書紀』（岩波文庫、黒板勝美編）を底本とする全文テキスト（雲居の文庫がCC0で配布するOCRテキスト）",
+   "text_quality_default": "B",
+   "quality_note": "OCR由来テキストのため品質B。重要な引用は校訂本との照合を前提とする。"
+  }
+ ],
+ "claims": [
+  {
+   "id": "amanoiwato:CLM-000001",
+   "type": "description",
+   "statement": "古事記では、須佐之男命の乱行をきっかけに、天照大御神が天岩屋戸に隠れる",
+   "scope": "対象は古事記上巻の当該段の記述。乱行の具体的内容は本Claimでは扱わない。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "amanoiwato:ENT-000001",
+    "amanoiwato:ENT-000002",
+    "amanoiwato:ENT-000005"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "原典テキスト（古事記）で本文を確認して登録"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "amanoiwato:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+     "location": "古事記上巻・天の石屋戸の段",
+     "original_notation": "天照らす大御神",
+     "original_text": "天照らす大御神見畏みて、天の石屋戸を開きてさし隠りましき"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "amanoiwato:CLM-000002",
+   "type": "description",
+   "statement": "古事記では、天宇受売命が天岩屋戸の前で踊り、八百万の神々が笑った",
+   "scope": "対象は古事記上巻の当該段の記述。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "amanoiwato:ENT-000003",
+    "amanoiwato:ENT-000005"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "原典テキスト（古事記）で本文を確認して登録"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "amanoiwato:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+     "location": "古事記上巻・天の石屋戸の段",
+     "original_notation": "天の宇受賣の命",
+     "original_text": "天の宇受賣の命、天の香山の天の日影を手次に繋けて…天の石屋戸に覆槽伏せて蹈みとどろこし、神懸りして…ここに高天の原動みて八百萬の神共に咲ひき"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "amanoiwato:CLM-000003",
+   "type": "description",
+   "statement": "古事記では、天手力男神が天照大御神の手を取って岩屋戸から引き出した",
+   "scope": "対象は古事記上巻の当該段の記述。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "amanoiwato:ENT-000004",
+    "amanoiwato:ENT-000001",
+    "amanoiwato:ENT-000005"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "原典テキスト（古事記）で本文を確認して登録"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "amanoiwato:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+     "location": "古事記上巻・天の石屋戸の段",
+     "original_notation": "天の手力男の神",
+     "original_text": "その隱り立てる手力男の神、その御手を取りて引き出だしまつりき"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "amanoiwato:CLM-000004",
+   "type": "description",
+   "statement": "日本書紀にも天岩戸の神話が記録されており、一書（異伝）として異なる伝承も併記されている",
+   "scope": "対象は日本書紀の当該巻の本文と一書。異伝の内容の詳細は本Claimでは扱わない。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "amanoiwato:ENT-000005"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "B",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "原典テキスト（日本書紀）で本文を確認して登録"
+     },
+     {
+      "date": "2026-12-03",
+      "trigger": "inspection_fix",
+      "basis_grade": "B",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠にOCR由来のテキスト（品質B）を含むため、評価ルールに基づき根拠評価をAからBへ変更"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "amanoiwato:SRC-000002",
+     "evidence_type": "literature",
+     "text_quality": "B",
+     "edition": "『訓読日本書紀』（岩波文庫、黒板勝美編）を底本とする全文テキスト（雲居の文庫がCC0で配布するOCRテキスト）",
+     "location": "日本書紀・神代上",
+     "original_notation": "天石窟・天石窟戶",
+     "original_text": "乃ち天石窟に入りまして磐戶を門着しつ"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "amanoiwato:CLM-000005",
+   "type": "description",
+   "statement": "岩戸の名称は、古事記では「天の石屋戸」、日本書紀では「天石窟（戸）」と表記が異なる",
+   "scope": "対象は両書の当該段の表記。表記の差の理由は主張しない。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "amanoiwato:ENT-000005"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "B",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "古事記・日本書紀の両書の本文で表記を確認して登録"
+     },
+     {
+      "date": "2026-12-03",
+      "trigger": "inspection_fix",
+      "basis_grade": "B",
+      "conclusion_grade": null,
+      "summary": "検収時の見直し：根拠にOCR由来のテキスト（品質B）を含むため、評価ルールに基づき根拠評価をAからBへ変更"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "amanoiwato:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+     "location": "古事記上巻・天の石屋戸の段",
+     "original_notation": "天の石屋戸",
+     "original_text": "天の石屋戸を開きてさし隱りましき"
+    },
+    {
+     "source_id": "amanoiwato:SRC-000002",
+     "evidence_type": "literature",
+     "text_quality": "B",
+     "edition": "『訓読日本書紀』（岩波文庫、黒板勝美編）を底本とする全文テキスト（雲居の文庫がCC0で配布するOCRテキスト）",
+     "location": "日本書紀・神代上",
+     "original_notation": "天石窟・天石窟戶",
+     "original_text": "乃ち天石窟に入りまして、磐戶を閉して幽居しぬ"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "amanoiwato:CLM-000006",
+   "type": "description",
+   "statement": "古事記では、天宇受売命は猿女の君（さるめのきみ）の祖とされる",
+   "scope": "対象は古事記上巻の当該段の記述。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "amanoiwato:ENT-000003"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "原典テキスト（古事記）で本文を確認して登録"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source_id": "amanoiwato:SRC-000001",
+     "evidence_type": "literature",
+     "text_quality": "A",
+     "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+     "location": "古事記上巻",
+     "original_notation": "天の宇受賣の命",
+     "original_text": "天の宇受賣の命は猿女の君等が祖"
+    }
+   ],
+   "absence_record": null
+  },
+  {
+   "id": "amanoiwato:CLM-000007",
+   "type": "absence",
+   "statement": "古事記の天岩屋戸の段に、岩戸の実在の所在地を示す記述は現れない",
+   "scope": "対象は古事記上巻・天の石屋戸の段（2026-12-03に通読して目視確認）。段中に現れる場所は高天の原・天の安の河原などの神話上の場所のみで、現実の所在地を示す記述はない。他資料・他段への一般化はしない。",
+   "evidence_types": [
+    "literature"
+   ],
+   "subject_entity_ids": [
+    "amanoiwato:ENT-000005"
+   ],
+   "basis_claim_ids": [],
+   "evaluation": {
+    "basis_grade": "A",
+    "conclusion_grade": null,
+    "history": [
+     {
+      "date": "2026-12-03",
+      "trigger": "initial_registration",
+      "basis_grade": "A",
+      "conclusion_grade": null,
+      "summary": "原典テキスト（古事記）の当該段を確認して登録"
+     }
+    ]
+   },
+   "sources": [],
+   "absence_record": {
+    "method": "目視による通読",
+    "search_terms": [
+     "天岩屋戸",
+     "岩戸"
+    ],
+    "checked_at": "2026-12-03",
+    "checked_sources": [
+     {
+      "source_id": "amanoiwato:SRC-000001",
+      "edition": "『校註 古事記』（角川文庫、武田祐吉 注釈校訂、親本：眞福寺本）",
+      "range": "上巻・天の石屋戸の段（通読）",
+      "evidence_type": "literature",
+      "text_quality": "A"
+     }
+    ],
+    "result": "古事記上巻・天の石屋戸の段を通読し、現実の所在地を示す記述はなかった。段中に現れる場所表現は高天の原・天の安の河原など神話上の場所のみ",
+    "search_terms_note": "検索語は補助確認として使用：現代の通称「天岩屋戸」は古事記本文に0件（本文の表記は「天の石屋戸」）。「岩戸」は5件ヒットするが、いずれも校註の注釈等であり神話本文の所在地記述ではない。不在判定の本体は目視による通読"
+   }
+  }
+ ],
+ "relations": []
+}
