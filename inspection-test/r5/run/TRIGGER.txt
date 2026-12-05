@@ -1,3 +1,3 @@
 r5 verifier trigger
-triggered_at: 2026-12-05T10:26:47+09:00
-triggered_by: Kuma (runner fix: propagate failure exit codes; NOT LISTED counted as failure)
+triggered_at: 2026-12-05T12:04:03+09:00
+triggered_by: Kuma (Actions failure demonstration approved by director 2026-12-05 12:02: unlisted dummy file added; expect runner_exit_code 1 and job failure, results still committed)
