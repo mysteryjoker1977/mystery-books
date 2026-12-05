@@ -1,10 +1,16 @@
-TEAM JOKER r5パッケージ base64分割ファイルの案内
-連結順序: part1 → part2 → part3（この順に連結してbase64デコードするとZIPが復元できます）
+TEAM JOKER r5パッケージ base64分割ファイルの案内（2026-12-05 訂正版）
+連結順序: part1 → part2 → part3 → part4（この順に連結してbase64デコードするとZIPが復元できます）
 ZIPファイル名: public-data-v2-candidate-r5-2026-12-05.zip
 ZIPサイズ: 129612 バイト
 ZIP SHA-256: ae76142e0139f1af90cf15c551ece84f7c2f127876a168d10ff87961d2db34ff
 分割数: 4
-- inspection-test/r5/public-data-v2-candidate-r5-2026-12-05.zip.b64.part1 (57981 chars, sha256 6bf800f71bfe30396c461dc2bbe1e0a868cec2b0ebadd87ea348d92485ed42b9)
-- inspection-test/r5/public-data-v2-candidate-r5-2026-12-05.zip.b64.part2 (57981 chars, sha256 53bedcc898dd7c3a11e9ee7e4cf04d69522c46b030198a4fc929446d8955535a)
-- inspection-test/r5/public-data-v2-candidate-r5-2026-12-05.zip.b64.part3 (57981 chars, sha256 1624752d5e79b2af256e3449ff2977cd4ff692518b6a1b08f1a87345e2d965bd)
-- inspection-test/r5/public-data-v2-candidate-r5-2026-12-05.zip.b64.part4 (1147 chars, sha256 39b4e69a4ae6ca9f157df04ef482104d4d88e7b72c2f1ac891786b74fda5583a)
+
+【パート別ハッシュの訂正】初版MANIFESTの文字数・SHA-256は、改行（LF）を含む保存バイト列で計算した値でした。
+GitHub連携の fetch_file はLFを取り除いたテキストを返すため、ソラ側の実測（LFなし）と一致しませんでした。
+以下に、LFなし形式（ソラ側で再現可能な値）と、LFあり形式（保存バイト列）の両方を記載します。
+base64は空白・改行を無視するため、どちらの形式から連結・デコードしても同じZIPが復元できます（全体SHA-256で照合済み）。
+
+- part1: LFなし 57228 chars, sha256 92b37f3af87bca68127b13c2861647bf6843e93d4165d1ec9b8afa416e2ca49b ／ LFあり 57981 chars, sha256 6bf800f71bfe30396c461dc2bbe1e0a868cec2b0ebadd87ea348d92485ed42b9
+- part2: LFなし 57228 chars, sha256 b79b259fb225689f173eef697ac1f2703c57dc1716a74d88823ebe0e37893599 ／ LFあり 57981 chars, sha256 53bedcc898dd7c3a11e9ee7e4cf04d69522c46b030198a4fc929446d8955535a
+- part3: LFなし 57228 chars, sha256 ac3addb6ac9289385702ba00017a0a8c3ad6c3758cbb285782635d9307869791 ／ LFあり 57981 chars, sha256 1624752d5e79b2af256e3449ff2977cd4ff692518b6a1b08f1a87345e2d965bd
+- part4: LFなし 1132 chars, sha256 5a220c06543e111c608982989fcbb74592849181fbd7bf3fbd9835d9c337a130 ／ LFあり 1147 chars, sha256 39b4e69a4ae6ca9f157df04ef482104d4d88e7b72c2f1ac891786b74fda5583a
