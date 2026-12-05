@@ -1,3 +1,3 @@
 r5 verifier trigger
-triggered_at: 2026-12-05T12:05:56+09:00
-triggered_by: Kuma (recovery run after Actions failure demonstration: dummy file removed; expect ALL PASS and runner_exit_code 0)
+triggered_at: 2026-12-05T12:24:17+09:00
+triggered_by: Kuma (proposal 3 verification: trigger narrowed to TRIGGER.txt only and checkout pinned by SHA; expect ALL PASS and runner_exit_code 0)
