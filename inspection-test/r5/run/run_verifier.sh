@@ -44,7 +44,7 @@ names = sorted(n for n in os.listdir(pkg) if os.path.isfile(os.path.join(pkg, n)
 lines = []
 lines.append("# r5 package per-file SHA-256 (computed in the clean runner) vs package MANIFEST.json")
 lines.append("# columns: filename<TAB>bytes<TAB>actual_sha256<TAB>manifest_sha256<TAB>verdict")
-n_match = n_mismatch = 0
+n_match = n_mismatch = n_not_listed = 0
 for name in names:
     path = os.path.join(pkg, name)
     data = open(path, "rb").read()
@@ -60,16 +60,29 @@ for name in names:
             n_mismatch += 1
         lines.append(f"{name}\t{len(data)}\t{h}\t{exp['sha256']}\t{'MATCH' if ok else 'MISMATCH'}")
     else:
+        n_not_listed += 1
         lines.append(f"{name}\t{len(data)}\t{h}\t-\tNOT LISTED IN MANIFEST")
 missing = [n for n in listed if not os.path.isfile(os.path.join(pkg, n))]
 for n in missing:
     lines.append(f"{n}\t-\t-\t{listed[n]['sha256']}\tMISSING IN PACKAGE")
-lines.append(f"# summary: files_in_package={len(names)} manifest_listed={len(listed)} match={n_match} mismatch={n_mismatch} missing={len(missing)}")
+lines.append(f"# summary: files_in_package={len(names)} manifest_listed={len(listed)} match={n_match} mismatch={n_mismatch} missing={len(missing)} not_listed={n_not_listed}")
 open(out, "w", encoding="utf-8").write("\n".join(lines) + "\n")
 print("\n".join(lines))
+bad = n_mismatch + len(missing) + n_not_listed
+if bad:
+    print(f"# per-file check FAILED: mismatch={n_mismatch} missing={len(missing)} not_listed={n_not_listed}", file=sys.stderr)
+    sys.exit(1)
 PYEOF
 HCODE=$?
 echo "per_file_hashes_exit_code: $HCODE" >> "$LOG"
-echo "runner finished: verifier_exit_code=$VCODE per_file_hashes_exit_code=$HCODE"
-# Always exit 0 so the workflow can commit the results either way.
-exit 0
+if [ "$VCODE" -ne 0 ] || [ "$HCODE" -ne 0 ]; then
+  RCODE=1
+else
+  RCODE=0
+fi
+echo "runner_exit_code: $RCODE" >> "$LOG"
+echo "runner finished: verifier_exit_code=$VCODE per_file_hashes_exit_code=$HCODE runner_exit_code=$RCODE"
+# Exit non-zero on any failure so the workflow job is marked failed.
+# Both result files are already written above, and the workflow's
+# commit step runs with if: always(), so results are committed either way.
+exit $RCODE
