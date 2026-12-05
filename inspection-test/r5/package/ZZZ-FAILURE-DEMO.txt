@@ -1,3 +1,0 @@
-TEAM JOKER r5 Actions failure demonstration (temporary dummy file).
-This file is intentionally NOT listed in MANIFEST.json so the per-file hash check reports NOT LISTED and the runner exits non-zero.
-It will be deleted immediately after the failure run is confirmed.
