@@ -1,6 +1,6 @@
 === TEAM JOKER r5 verifier run (GitHub Actions clean environment) ===
-date_utc: 2026-12-05T01:27:06Z
-runner_os: Linux 7.0.0-1020-azure x86_64
+date_utc: 2026-12-05T03:04:37Z
+runner_os: Linux 7.0.0-1018-aws x86_64
 python: Python 3.14.4
 layout: inspection-test/r5/package -> files/pkg ; inspection-test/r5/prototype-v18 -> hidden_files/snapshots/phase0-snapshot-v18-2026-12-05
 --- verifier output (stdout+stderr) ---
@@ -296,7 +296,7 @@ python: 3.14.4 / Linux x86_64
 [PASS] amanoiwato: no excluded record IDs in public data []
 [PASS] amanoiwato: quotation review is exactly 1:1 with public quotations unreviewed=[] extra=[]
 [PASS] published count is 28 (28)
-[PASS] excluded set is exactly amanoiwato CLM-000008/000009 {('amanoiwato', 'CLM-000009'), ('amanoiwato', 'CLM-000008')}
+[PASS] excluded set is exactly amanoiwato CLM-000008/000009 {('amanoiwato', 'CLM-000008'), ('amanoiwato', 'CLM-000009')}
 == F. Wikisource source excluded from seoritsuhime public data ==
 [PASS] seoritsuhime:SRC-000005 appears nowhere 
 [PASS] seoritsuhime:CLM-000007 keeps 2 primary sources + 2 r5 secondary sources ['seoritsuhime:SRC-000003', 'seoritsuhime:SRC-000001', 'seoritsuhime:SRC-000006', 'seoritsuhime:SRC-000007']
@@ -678,5 +678,5 @@ python: 3.14.4 / Linux x86_64
 == result: ALL PASS ==
 --- end of verifier output ---
 verifier_exit_code: 0
-per_file_hashes_exit_code: 0
-runner_exit_code: 0
+per_file_hashes_exit_code: 1
+runner_exit_code: 1
